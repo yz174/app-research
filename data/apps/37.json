@@ -1,0 +1,28 @@
+{
+  "id": 37,
+  "name": "systeme.io",
+  "category": "Marketing, Ads, Email and Social",
+  "one_liner": "All-in-one funnel builder with email marketing, courses, and affiliate management.",
+  "auth_methods": ["API key"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {"type": ["REST"], "breadth": "narrow", "notes": "Public API (developer.systeme.io) covers contacts, tags, and a limited set of other resources, authenticated via 'X-API-Key' header. Up to 3 API keys can be self-generated from account settings; no explicit paid-plan gate was found on the API docs pages fetched."},
+  "existing_mcp": "none",
+  "mcp_note": "No official or community MCP server found for systeme.io in this research pass.",
+  "composio_toolkit": "no",
+  "composio_note": "Confirmed not a Composio toolkit per pre-checked catalog status.",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developer.systeme.io/reference/api",
+    "https://help.systeme.io/article/2323-how-to-create-a-public-api-key-on-systeme-io"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {"auth_methods": ["API key"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-selfserve"},
+    "v2": {"auth_methods": ["API key"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-selfserve"},
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

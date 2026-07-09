@@ -1,0 +1,28 @@
+{
+  "id": 40,
+  "name": "SendGrid",
+  "category": "Marketing, Ads, Email and Social",
+  "one_liner": "Twilio SendGrid's transactional/marketing email-sending API.",
+  "auth_methods": ["API key", "Bearer token"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {"type": ["REST", "Webhooks"], "breadth": "broad", "notes": "Web API v3 authenticated via 'Authorization: Bearer <API_KEY>' header; API keys are self-generated in the dashboard with granular scopes. Free tier gives 100 emails/day with no credit card required."},
+  "existing_mcp": "community",
+  "mcp_note": "Community SendGrid/Twilio MCP servers exist on GitHub; no official vendor MCP confirmed in this pass.",
+  "composio_toolkit": "yes",
+  "composio_note": "Confirmed catalog slug 'sendgrid' at https://composio.dev/toolkits/sendgrid",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://www.twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
+    "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/api-keys"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {"auth_methods": ["API key"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-catalog"},
+    "v2": {"auth_methods": ["API key", "Bearer token"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-catalog"},
+    "changed_fields": ["auth_methods (clarified API key is presented as Bearer token in Authorization header)"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

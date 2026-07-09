@@ -1,0 +1,29 @@
+{
+  "id": 34,
+  "name": "GoHighLevel",
+  "category": "Marketing, Ads, Email and Social",
+  "one_liner": "All-in-one CRM/marketing-automation platform (funnels, SMS, email, pipelines) for agencies.",
+  "auth_methods": ["OAuth2", "API key"],
+  "self_serve_vs_gated": "paid-plan-required",
+  "api_surface": {"type": ["REST", "Webhooks"], "breadth": "broad", "notes": "API v2 supports OAuth2 (marketplace apps) and Private Integration Tokens; documented at highlevel.stoplight.io / marketplace.gohighlevel.com/docs. Cheapest paid plan ($97/mo Starter, 14-day free trial) includes only 'Basic API Access'; there is no free/no-trial tier."},
+  "existing_mcp": "community",
+  "mcp_note": "Community GoHighLevel MCP servers exist on GitHub; no official vendor-published MCP confirmed.",
+  "composio_toolkit": "no",
+  "composio_note": "Confirmed not a Composio toolkit per pre-checked catalog status.",
+  "buildability_verdict": "buildable-with-paid",
+  "blocker": "No free tier; a paid subscription (with 14-day trial) is required to obtain API credentials.",
+  "evidence_urls": [
+    "https://marketplace.gohighlevel.com/docs/",
+    "https://www.gohighlevel.com/pricing",
+    "https://highlevel.stoplight.io/docs/integrations/6d8a9d06190b0-fa-qs"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {"auth_methods": ["API key"], "self_serve_vs_gated": "self-serve-trial", "buildability_verdict": "build-now-selfserve"},
+    "v2": {"auth_methods": ["OAuth2", "API key"], "self_serve_vs_gated": "paid-plan-required", "buildability_verdict": "buildable-with-paid"},
+    "changed_fields": ["auth_methods (added OAuth2)", "self_serve_vs_gated (trial->paid-plan-required, no perpetual free tier)", "buildability_verdict"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

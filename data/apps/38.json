@@ -1,0 +1,28 @@
+{
+  "id": 38,
+  "name": "Pinterest",
+  "category": "Marketing, Ads, Email and Social",
+  "one_liner": "Pinterest's API for managing pins, boards, ads, and analytics on behalf of users/businesses.",
+  "auth_methods": ["OAuth2"],
+  "self_serve_vs_gated": "admin-approval",
+  "api_surface": {"type": ["REST"], "breadth": "moderate", "notes": "OAuth2 (Authorization Code and Client Credentials grants) protects the API; new developer apps are subject to a review queue ('Application requests are reviewed each business day') before receiving Trial/production access."},
+  "existing_mcp": "none",
+  "mcp_note": "No official or notable community Pinterest MCP server found in this research pass.",
+  "composio_toolkit": "no",
+  "composio_note": "Confirmed not a Composio toolkit per pre-checked catalog status.",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "New apps must pass Pinterest's manual app-review queue before receiving Trial access; approval is not instantaneous but is not a paid/partnership gate either.",
+  "evidence_urls": [
+    "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/",
+    "https://developers.pinterest.com/docs/getting-started/connect-app/"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {"auth_methods": ["OAuth2"], "self_serve_vs_gated": "self-serve-trial", "buildability_verdict": "build-now-selfserve"},
+    "v2": {"auth_methods": ["OAuth2"], "self_serve_vs_gated": "admin-approval", "buildability_verdict": "build-now-selfserve"},
+    "changed_fields": ["self_serve_vs_gated (self-serve-trial -> admin-approval, since new apps go through a review queue before Trial access)"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

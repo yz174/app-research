@@ -1,0 +1,53 @@
+{
+  "id": 36,
+  "name": "Klaviyo",
+  "category": "Marketing, Ads, Email and Social",
+  "one_liner": "E-commerce-focused email/SMS marketing platform with profiles, segments, flows, and events API.",
+  "auth_methods": [
+    "API key",
+    "OAuth2"
+  ],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "notes": "Server-side /api endpoints use Private API Key ('Klaviyo-API-Key' header); client-side /client endpoints use a public 6-char key; OAuth recommended for marketplace tech partners. Free plan (up to 250 profiles, 500 emails/mo) exists and API keys are self-generated in-app."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Klaviyo has documented OAuth flows aimed at 'tech partners' building marketplace apps, consistent with an official integrations program; a dedicated official MCP server was not directly confirmed in this pass (treat as medium confidence).",
+  "composio_toolkit": "yes",
+  "composio_note": "Confirmed catalog slug 'klaviyo' at https://composio.dev/toolkits/klaviyo",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developers.klaviyo.com/en/docs/authenticate_",
+    "https://developers.klaviyo.com/en/docs/set_up_oauth",
+    "https://www.klaviyo.com/pricing"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "API key"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": [
+        "API key",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [
+      "auth_methods (added OAuth2)"
+    ],
+    "human_checked": true,
+    "human_verdict": "correct",
+    "human_note": "Hand-scored 2026-07-09 vs primary source: Klaviyo free tier issues API keys; in Composio catalog"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": 32,
+  "name": "Meta Ads",
+  "category": "Marketing, Ads, Email and Social",
+  "one_liner": "Meta's Marketing API for creating and managing Facebook/Instagram ad campaigns and audiences.",
+  "auth_methods": [
+    "OAuth2"
+  ],
+  "self_serve_vs_gated": "admin-approval",
+  "api_surface": {
+    "type": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "notes": "Graph API-based Marketing API; Limited Access is auto-granted for dev/testing, but production ('Full Access') requires Meta App Review, 500+ calls/15 days track record, and business verification."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Meta has published an official Meta MCP server per third-party reporting (AdAdvisor blog referenced an official Meta MCP with reviewed-app OAuth); treat with medium confidence pending direct vendor confirmation.",
+  "composio_toolkit": "yes",
+  "composio_note": "Confirmed: composio.dev/toolkits/metaads exists (HTTP 200, ~50 tools). Distinct from the 'facebook' toolkit (Pages). Original probe missed the 'metaads' slug.",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developers.facebook.com/docs/marketing-api/get-started/authorization",
+    "https://developers.facebook.com/docs/marketing-api/"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "admin-approval",
+      "buildability_verdict": "needs-outreach"
+    },
+    "v2": {
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "admin-approval",
+      "buildability_verdict": "needs-outreach"
+    },
+    "changed_fields": [],
+    "human_checked": true,
+    "human_verdict": "correct",
+    "human_note": "Hand-scored 2026-07-09 vs primary source: Meta app review for API; toolkit composio.dev/toolkits/metaads=200 (fetched)"
+  }
+}

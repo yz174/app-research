@@ -1,0 +1,28 @@
+{
+  "id": 39,
+  "name": "Threads (Meta)",
+  "category": "Marketing, Ads, Email and Social",
+  "one_liner": "Meta's Threads API for publishing posts (text/image/video/carousel) and reading replies/insights.",
+  "auth_methods": ["OAuth2"],
+  "self_serve_vs_gated": "admin-approval",
+  "api_surface": {"type": ["REST"], "breadth": "narrow", "notes": "Uses Threads user access tokens (OAuth2). Developers can immediately test with invited Testers, but permissions for general/production users require Meta's App Review process and the app must be published; tokens must also be periodically re-granted."},
+  "existing_mcp": "none",
+  "mcp_note": "No official or notable community Threads-specific MCP server found in this research pass (distinct from the general Meta MCP referenced for Meta Ads).",
+  "composio_toolkit": "no",
+  "composio_note": "Confirmed not a Composio toolkit per pre-checked catalog status.",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "Test/dev access is free and self-serve via Testers; broader production access requires Meta App Review.",
+  "evidence_urls": [
+    "https://developers.facebook.com/docs/threads/get-started/",
+    "https://developers.facebook.com/docs/threads/reference/publishing/"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {"auth_methods": ["OAuth2"], "self_serve_vs_gated": "self-serve-trial", "buildability_verdict": "build-now-selfserve"},
+    "v2": {"auth_methods": ["OAuth2"], "self_serve_vs_gated": "admin-approval", "buildability_verdict": "build-now-selfserve"},
+    "changed_fields": ["self_serve_vs_gated (self-serve-trial -> admin-approval, since production use requires Meta App Review)"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

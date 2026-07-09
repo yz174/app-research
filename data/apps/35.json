@@ -1,0 +1,29 @@
+{
+  "id": 35,
+  "name": "Mailchimp",
+  "category": "Marketing, Ads, Email and Social",
+  "one_liner": "Email marketing and marketing-automation platform with contact/audience and campaign management APIs.",
+  "auth_methods": ["API key", "OAuth2", "Basic"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {"type": ["REST", "Webhooks"], "breadth": "broad", "notes": "Marketing API supports HTTP Basic Auth with an API key or OAuth2 Bearer tokens; API keys are self-generated in-app. Free plan (250 contacts, 500 sends/mo) is available and generally includes API access, though some advanced endpoints are plan-gated."},
+  "existing_mcp": "community",
+  "mcp_note": "Community Mailchimp MCP servers exist (e.g. on GitHub/Smithery); no official vendor MCP confirmed in this pass.",
+  "composio_toolkit": "yes",
+  "composio_note": "Confirmed catalog slug 'mailchimp' at https://composio.dev/toolkits/mailchimp",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://mailchimp.com/developer/marketing/docs/fundamentals/",
+    "https://mailchimp.com/help/about-api-keys/",
+    "https://mailchimp.com/pricing/marketing/"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {"auth_methods": ["API key"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-catalog"},
+    "v2": {"auth_methods": ["API key", "OAuth2", "Basic"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-catalog"},
+    "changed_fields": ["auth_methods (added OAuth2 and Basic auth mode)"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

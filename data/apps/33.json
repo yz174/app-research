@@ -1,0 +1,28 @@
+{
+  "id": 33,
+  "name": "LinkedIn Ads",
+  "category": "Marketing, Ads, Email and Social",
+  "one_liner": "LinkedIn's Marketing/Advertising API for managing campaigns, ad accounts, and analytics.",
+  "auth_methods": ["OAuth2"],
+  "self_serve_vs_gated": "partnership-or-contact-sales",
+  "api_surface": {"type": ["REST"], "breadth": "moderate", "notes": "Advertising API access requires becoming an approved Marketing Developer Platform (MDP) partner; approval involves a formal application, legal-entity verification, and a review that can take weeks/months."},
+  "existing_mcp": "none",
+  "mcp_note": "No official or notable community LinkedIn Ads MCP server found in this research pass.",
+  "composio_toolkit": "yes",
+  "composio_note": "Confirmed catalog slug 'linkedin_ads' at https://composio.dev/toolkits/linkedin_ads",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access",
+    "https://developer.linkedin.com/product-catalog/marketing/advertising-api"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {"auth_methods": ["OAuth2"], "self_serve_vs_gated": "partnership-or-contact-sales", "buildability_verdict": "build-now-catalog"},
+    "v2": {"auth_methods": ["OAuth2"], "self_serve_vs_gated": "partnership-or-contact-sales", "buildability_verdict": "build-now-catalog"},
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

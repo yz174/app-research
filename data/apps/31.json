@@ -1,0 +1,29 @@
+{
+  "id": 31,
+  "name": "Google Ads",
+  "category": "Marketing, Ads, Email and Social",
+  "one_liner": "Google's platform API for managing search/display/video ad campaigns, budgets, and reporting.",
+  "auth_methods": ["OAuth2"],
+  "self_serve_vs_gated": "admin-approval",
+  "api_surface": {"type": ["REST", "gRPC"], "breadth": "broad", "notes": "Google Ads API covers campaigns, keywords, reporting (GAQL); requires OAuth2 token + a Google-approved developer token sent as a header on every call."},
+  "existing_mcp": "community",
+  "mcp_note": "Several community Google Ads MCP servers exist on GitHub; no official Google-published MCP found.",
+  "composio_toolkit": "yes",
+  "composio_note": "Confirmed catalog slug 'googleads' at https://composio.dev/toolkits/googleads",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developers.google.com/google-ads/api/docs/api-policy/developer-token",
+    "https://developers.google.com/google-ads/api/docs/oauth/overview",
+    "https://developers.google.com/google-ads/api/rest/auth"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {"auth_methods": ["OAuth2"], "self_serve_vs_gated": "admin-approval", "buildability_verdict": "build-now-catalog"},
+    "v2": {"auth_methods": ["OAuth2"], "self_serve_vs_gated": "admin-approval", "buildability_verdict": "build-now-catalog"},
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}
