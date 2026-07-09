@@ -1,0 +1,41 @@
+{
+  "id": 13,
+  "name": "Freshdesk",
+  "category": "Support and Helpdesk",
+  "one_liner": "Cloud-based customer support and ticketing helpdesk software by Freshworks.",
+  "auth_methods": ["API key", "Basic"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST", "Webhooks"],
+    "breadth": "broad",
+    "notes": "Freshdesk API v2 covers tickets, contacts, companies, agents, conversations; HTTP Basic auth using API key as username (any string as password, base64-encoded); username/password auth deprecated since Aug 2021."
+  },
+  "existing_mcp": "community",
+  "mcp_note": "Multiple community servers, e.g. github.com/effytech/freshdesk_mcp, github.com/NeuraLegion/freshdesk_mcp, and a CData JDBC connector. No official vendor MCP found.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'freshdesk', https://composio.dev/toolkits/freshdesk",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developer.freshdesk.com/api/v1/",
+    "https://www.freshworks.com/freshdesk/pricing/",
+    "https://support.freshdesk.com/en/support/solutions/articles/50000003346-api-key-based-authentication"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key", "Basic"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["API key", "Basic"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": ["self_serve_vs_gated"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

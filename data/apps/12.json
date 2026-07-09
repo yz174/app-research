@@ -1,0 +1,41 @@
+{
+  "id": 12,
+  "name": "Intercom",
+  "category": "Support and Helpdesk",
+  "one_liner": "Customer messaging platform combining live chat, helpdesk, and Fin AI agent.",
+  "auth_methods": ["Bearer token", "OAuth2"],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {
+    "type": ["REST", "Webhooks", "MCP-only"],
+    "breadth": "broad",
+    "notes": "REST API covering conversations, contacts, tickets, companies, articles; access tokens generated per-app in Developer Hub, Bearer header auth; public integrations require OAuth2. Also has an official remote MCP server."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Intercom hosts an official remote MCP server (mcp.intercom.com/mcp) with OAuth or Bearer token auth; repo referenced at github.com/intercom/intercom-mcp-server. Currently US-hosted workspaces only.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'intercom', https://composio.dev/toolkits/intercom",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+    "https://www.intercom.com/pricing",
+    "https://developers.intercom.com/docs/guides/mcp"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["Bearer token", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": ["auth_methods"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

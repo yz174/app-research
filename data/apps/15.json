@@ -1,0 +1,41 @@
+{
+  "id": 15,
+  "name": "Pylon",
+  "category": "Support and Helpdesk",
+  "one_liner": "B2B customer support platform unifying Slack, email, and chat for SaaS companies.",
+  "auth_methods": ["Bearer token"],
+  "self_serve_vs_gated": "paid-plan-required",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "narrow",
+    "notes": "REST API covers accounts, contacts, issues, messages; bearer token auth; only Admin users can create API tokens; rate-limited (e.g. 60 req/min on some endpoints)."
+  },
+  "existing_mcp": "none",
+  "mcp_note": "No dedicated official or community MCP server found for Pylon; developer hub mentions Zapier app but no MCP.",
+  "composio_toolkit": "no",
+  "composio_note": "Not a Composio toolkit as of this research.",
+  "buildability_verdict": "buildable-with-paid",
+  "blocker": "API access is gated to the Professional tier ($89/seat/mo, 3-seat minimum) and above; homepage funnels new prospects to 'Book a Demo' rather than instant self-serve signup.",
+  "evidence_urls": [
+    "https://docs.usepylon.com/pylon-docs/developer/api",
+    "https://www.usepylon.com/pricing",
+    "https://www.usepylon.com/"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key"],
+      "self_serve_vs_gated": "unknown",
+      "buildability_verdict": "needs-outreach"
+    },
+    "v2": {
+      "auth_methods": ["Bearer token"],
+      "self_serve_vs_gated": "paid-plan-required",
+      "buildability_verdict": "buildable-with-paid"
+    },
+    "changed_fields": ["auth_methods", "self_serve_vs_gated", "buildability_verdict"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

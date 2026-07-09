@@ -1,0 +1,40 @@
+{
+  "id": 18,
+  "name": "Help Scout",
+  "category": "Support and Helpdesk",
+  "one_liner": "Shared-inbox help desk software with email support, docs/knowledge base, and live chat.",
+  "auth_methods": ["OAuth2", "Bearer token"],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {
+    "type": ["REST", "Webhooks"],
+    "breadth": "broad",
+    "notes": "Mailbox API v2 (OAuth2 Authorization Code + Client Credentials flows, Bearer token in header, 48-hour token expiry, no refresh token for client-credentials); separate Docs API. API access starts at the Standard plan (200 req/min) — the permanent Free plan (up to 5 users) does not include API access."
+  },
+  "existing_mcp": "community",
+  "mcp_note": "Community server at github.com/drewburchfield/help-scout-mcp-server, supports Personal Access Token or OAuth2.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'help_scout', https://composio.dev/toolkits/help_scout",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+    "https://www.helpscout.com/pricing/"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["OAuth2", "API key"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["OAuth2", "Bearer token"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": ["auth_methods"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

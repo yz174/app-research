@@ -1,0 +1,41 @@
+{
+  "id": 19,
+  "name": "Gorgias",
+  "category": "Support and Helpdesk",
+  "one_liner": "E-commerce-focused helpdesk unifying support tickets across email, chat, social, and phone.",
+  "auth_methods": ["Basic", "OAuth2"],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {
+    "type": ["REST", "Webhooks"],
+    "breadth": "broad",
+    "notes": "REST API at https://{domain}.gorgias.com/api. Private apps authenticate with HTTP Basic auth (email + API key); public apps distributed to multiple merchants must use OAuth2. Postman collection available."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Official remote MCP server at mcp.gorgias.com/mcp, open beta since May 2026, free on every Helpdesk plan. Community servers also exist, e.g. github.com/mattcoatsworth/Gorgias-MCP-Server.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'gorgias', https://composio.dev/toolkits/gorgias",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://docs.gorgias.com/en-US/rest-api-208286",
+    "https://www.gorgias.com/pricing",
+    "https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-the-gorgias-mcp-6310546"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["Basic", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": ["auth_methods"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

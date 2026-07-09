@@ -1,0 +1,40 @@
+{
+  "id": 14,
+  "name": "Front",
+  "category": "Support and Helpdesk",
+  "one_liner": "Shared inbox and customer communication hub combining email, chat, and helpdesk workflows.",
+  "auth_methods": ["Bearer token", "OAuth2"],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {
+    "type": ["REST", "Webhooks"],
+    "breadth": "broad",
+    "notes": "Core API uses Bearer token auth (API tokens for single-instance integrations, OAuth2 required for public/partner integrations). Base API access included on all plans; higher rate limits are a paid add-on ($200/100 req-min/month)."
+  },
+  "existing_mcp": "community",
+  "mcp_note": "Community server at github.com/zqushair/Frontapp-MCP. No official vendor MCP found.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'front', https://composio.dev/toolkits/front",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://dev.frontapp.com/docs/authentication",
+    "https://www.front.com/pricing"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["Bearer token", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": ["auth_methods"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

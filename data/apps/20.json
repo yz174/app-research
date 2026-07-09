@@ -1,0 +1,53 @@
+{
+  "id": 20,
+  "name": "Gladly",
+  "category": "Support and Helpdesk",
+  "one_liner": "Enterprise customer service platform centered on a lifelong customer conversation timeline.",
+  "auth_methods": [
+    "Basic",
+    "API key"
+  ],
+  "self_serve_vs_gated": "partnership-or-contact-sales",
+  "api_surface": {
+    "type": [
+      "REST"
+    ],
+    "breadth": "moderate",
+    "notes": "REST APIs (Lookup API, Communications API, Public Answers API) are publicly documented at developer.gladly.com, but API tokens can only be created by an existing Gladly Administrator granting 'API User' permission to an account user \u2014 there is no path to credentials without an active Gladly contract."
+  },
+  "existing_mcp": "none",
+  "mcp_note": "No official or community MCP server found for Gladly.",
+  "composio_toolkit": "no",
+  "composio_note": "Not a Composio toolkit as of this research.",
+  "buildability_verdict": "needs-outreach",
+  "blocker": "No self-serve signup or free trial; site pushes 'Get a demo' / 'Try it yourself' (guided demo) and API access requires an existing paid subscription plus admin-granted permissions.",
+  "evidence_urls": [
+    "https://www.gladly.ai/pricing/",
+    "https://developer.gladly.com/rest/",
+    "https://developer.gladly.com/"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "unknown"
+      ],
+      "self_serve_vs_gated": "partnership-or-contact-sales",
+      "buildability_verdict": "needs-outreach"
+    },
+    "v2": {
+      "auth_methods": [
+        "Basic",
+        "API key"
+      ],
+      "self_serve_vs_gated": "partnership-or-contact-sales",
+      "buildability_verdict": "needs-outreach"
+    },
+    "changed_fields": [
+      "auth_methods"
+    ],
+    "human_checked": true,
+    "human_verdict": "correct",
+    "human_note": "Hand-scored 2026-07-09 vs primary source: gladly.ai/pricing \u2014 contact-sales; token needs paid+admin"
+  }
+}

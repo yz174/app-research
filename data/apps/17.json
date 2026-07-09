@@ -1,0 +1,51 @@
+{
+  "id": 17,
+  "name": "Plain",
+  "category": "Support and Helpdesk",
+  "one_liner": "Developer-focused customer support tool built around a GraphQL API and Slack-based workflows.",
+  "auth_methods": [
+    "Bearer token"
+  ],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {
+    "type": [
+      "GraphQL"
+    ],
+    "breadth": "moderate",
+    "notes": "GraphQL-only API at core-api.uk.plain.com/graphql/v1; scoped API keys sent as 'Authorization: Bearer <token>'; TypeScript SDK available; no REST surface documented."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Official MCP at plain.com/mcp (verified live, HTTP 308). Plain's GraphQL docs point agents to it.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'plain', https://composio.dev/toolkits/plain",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://www.plain.com/docs/graphql/introduction",
+    "https://www.plain.com/pricing"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "API key",
+        "Bearer token"
+      ],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": [
+        "Bearer token"
+      ],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [
+      "auth_methods"
+    ],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}
