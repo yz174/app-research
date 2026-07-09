@@ -1,0 +1,60 @@
+{
+  "id": 61,
+  "name": "GitHub",
+  "category": "Developer, Infra and Data Platforms",
+  "one_liner": "Git hosting platform with REST/GraphQL APIs for repos, issues, PRs, actions, and orgs.",
+  "auth_methods": [
+    "OAuth2",
+    "Bearer token",
+    "JWT"
+  ],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": [
+      "REST",
+      "GraphQL",
+      "Webhooks"
+    ],
+    "breadth": "broad",
+    "notes": "Full REST + GraphQL v4 API covering repos, issues, PRs, actions, packages, orgs; fine-grained PATs, OAuth apps, and GitHub Apps with JWT-based installation tokens."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "GitHub publishes an official MCP server (github/github-mcp-server).",
+  "composio_toolkit": "yes",
+  "composio_note": "slug: github, https://composio.dev/toolkits/github",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://docs.github.com/en/rest/quickstart",
+    "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+    "https://docs.github.com/en/rest/apps/oauth-applications"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "OAuth2",
+        "API key",
+        "Bearer token",
+        "JWT"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": [
+        "OAuth2",
+        "Bearer token",
+        "JWT"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [
+      "auth_methods (dropped generic 'API key' label; PATs are Bearer tokens in practice)"
+    ],
+    "human_checked": true,
+    "human_verdict": "correct",
+    "human_note": "Hand-scored 2026-07-09 vs primary source: GitHub free PAT; in Composio catalog"
+  }
+}

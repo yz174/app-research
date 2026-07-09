@@ -1,0 +1,40 @@
+{
+  "id": 69,
+  "name": "Datadog",
+  "category": "Developer, Infra and Data Platforms",
+  "one_liner": "Observability/monitoring platform with a broad REST API for metrics, logs, monitors, and dashboards.",
+  "auth_methods": ["API key"],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "broad",
+    "notes": "REST API authenticated via DD-API-KEY (+ DD-APPLICATION-KEY for many endpoints, no standard Bearer scheme). Official client libraries for Java, Python, Ruby, Go, JS/TS, Rust. Free account + 14-day full trial available."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Datadog publishes an official MCP server.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug: datadog, https://composio.dev/toolkits/datadog",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://docs.datadoghq.com/api/latest/",
+    "https://docs.datadoghq.com/account_management/api-app-keys.md"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["API key"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": "Confirmed two-header API-key + application-key scheme (not Bearer/OAuth2)."
+  }
+}

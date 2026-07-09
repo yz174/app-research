@@ -1,0 +1,54 @@
+{
+  "id": 68,
+  "name": "MongoDB Atlas",
+  "category": "Developer, Infra and Data Platforms",
+  "one_liner": "Managed MongoDB cloud service with an Admin REST API for provisioning clusters, users, and projects.",
+  "auth_methods": [
+    "HMAC-signed",
+    "OAuth2",
+    "Bearer token"
+  ],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "notes": "Atlas Administration API (v2) manages projects/clusters/users programmatically; does NOT provide access to data inside clusters (that requires separate DB driver/Data API credentials). Auth via legacy HTTP Digest API key pairs (being phased out) or newer OAuth2 client-credentials Service Accounts."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "MongoDB publishes an official MCP server (mongodb-mcp-server) for Atlas and cluster operations.",
+  "composio_toolkit": "no",
+  "composio_note": "Not currently a Composio toolkit.",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://www.mongodb.com/docs/atlas/api/atlas-admin-api/",
+    "https://www.mongodb.com/docs/atlas/api/api-authentication/"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "HMAC-signed"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "v2": {
+      "auth_methods": [
+        "HMAC-signed",
+        "OAuth2",
+        "Bearer token"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "changed_fields": [
+      "auth_methods (added newer OAuth2 Service Account client-credentials flow alongside legacy HTTP Digest key pairs)"
+    ],
+    "human_checked": true,
+    "human_verdict": "correct",
+    "human_note": "Hand-scored 2026-07-09 vs primary source: MongoDB Atlas free M0 tier + API keys; not in catalog"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": 62,
+  "name": "Vercel",
+  "category": "Developer, Infra and Data Platforms",
+  "one_liner": "Frontend cloud platform for deploying and managing web apps, with API for deployments, domains, and projects.",
+  "auth_methods": ["Bearer token", "OAuth2"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "broad",
+    "notes": "REST API covering deployments, projects, domains, env vars, teams; personal access tokens self-serve from dashboard, OAuth2 for integrations."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Vercel publishes an official MCP server for deployments/docs.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug: vercel, https://composio.dev/toolkits/vercel",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://vercel.com/docs/rest-api"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key", "OAuth2", "Bearer token"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["Bearer token", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": ["auth_methods (collapsed 'API key' into Bearer token usage)"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": "The specific /docs/rest-api page returned a 404 on fetch (docs restructured); confidence lowered to medium since auth details were confirmed from prior knowledge + partial nav content rather than a fully successful fetch of the auth section."
+  }
+}

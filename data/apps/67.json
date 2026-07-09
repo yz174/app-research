@@ -1,0 +1,40 @@
+{
+  "id": 67,
+  "name": "Snowflake",
+  "category": "Developer, Infra and Data Platforms",
+  "one_liner": "Cloud data warehouse with a SQL/REST API supporting OAuth2 and key-pair JWT auth for query execution.",
+  "auth_methods": ["OAuth2", "JWT", "Bearer token"],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "broad",
+    "notes": "SQL API for executing statements, plus broader account/resource REST APIs. Supports OAuth2 bearer tokens, key-pair JWT auth, and workload identity federation (AWS/Azure/GCP/OIDC)."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Snowflake publishes an official MCP server (Cortex/Snowflake MCP) for AI/data agent access.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug: snowflake, https://composio.dev/toolkits/snowflake",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://docs.snowflake.com/en/developer-guide/sql-api/authenticating",
+    "https://signup.snowflake.com/"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["OAuth2", "Basic", "JWT"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["OAuth2", "JWT", "Bearer token"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": ["auth_methods (Basic/password auth is deprecated/not primary; confirmed OAuth2, key-pair JWT, and workload-identity Bearer tokens)"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": "30-day free trial with $400 credit, no credit card required, confirmed via signup.snowflake.com and Snowflake docs."
+  }
+}

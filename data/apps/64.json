@@ -1,0 +1,40 @@
+{
+  "id": 64,
+  "name": "Cloudflare",
+  "category": "Developer, Infra and Data Platforms",
+  "one_liner": "Edge network/CDN/security platform with REST + GraphQL APIs for DNS, Workers, security, and analytics.",
+  "auth_methods": ["Bearer token", "API key", "OAuth2"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST", "GraphQL"],
+    "breadth": "broad",
+    "notes": "REST API for zones/DNS/Workers/security plus GraphQL Analytics API. Scoped API Tokens (Bearer) are recommended; legacy Global API Key (email+key) still supported. Self-serve from dashboard on free plan."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Cloudflare publishes multiple official MCP servers (Workers, docs, etc.).",
+  "composio_toolkit": "yes",
+  "composio_note": "slug: cloudflare, https://composio.dev/toolkits/cloudflare",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developers.cloudflare.com/fundamentals/api/",
+    "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key", "Bearer token", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["Bearer token", "API key", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": "Docs pages fetched confirmed API Token/API Key existence but not full detail (pricing/OAuth2 not explicitly stated in fetched excerpts); relying partly on prior knowledge, hence medium confidence."
+  }
+}

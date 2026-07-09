@@ -1,0 +1,40 @@
+{
+  "id": 66,
+  "name": "Neo4j",
+  "category": "Developer, Infra and Data Platforms",
+  "one_liner": "Graph database with an Aura management REST API (OAuth2 client-credentials) for provisioning instances.",
+  "auth_methods": ["OAuth2", "Bearer token"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "moderate",
+    "notes": "Aura API (api.neo4j.io) covers instance/tenant/project management via OAuth2 client-credentials tokens. Free/Professional tier users must add billing info (no charge) to unlock API credential creation; VDC/Enterprise have unrestricted access. Query access itself uses Bolt/HTTP Query API, not this management API."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Neo4j publishes an official MCP server (mcp-neo4j) for Cypher/graph queries.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug: neo4j, https://composio.dev/toolkits/neo4j",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://neo4j.com/docs/aura/platform/api/overview/",
+    "https://neo4j.com/docs/aura/platform/api/authentication/"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": ["Basic", "API key"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["OAuth2", "Bearer token"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": ["auth_methods", "self_serve_vs_gated"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": "Actual mechanism is OAuth2 client-credentials (client ID/secret -> Bearer access token), not Basic/API-key as guessed. Free tier requires entering billing details (no charge) before API credentials can be created, a minor gate short of full self-serve-free."
+  }
+}

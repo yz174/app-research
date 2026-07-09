@@ -1,0 +1,40 @@
+{
+  "id": 70,
+  "name": "Sentry",
+  "category": "Developer, Infra and Data Platforms",
+  "one_liner": "Error/performance monitoring platform with a REST API for issues, events, releases, and projects.",
+  "auth_methods": ["Bearer token", "OAuth2"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "broad",
+    "notes": "Web API covering organizations, teams, projects, events, dashboards, monitors, releases, replays. Auth via personal/internal-integration Bearer tokens or OAuth2 (authorization code + PKCE, plus device flow); legacy Basic-auth API keys disabled for new accounts."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Sentry publishes an official MCP server for issue/error data access.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug: sentry, https://composio.dev/toolkits/sentry",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://docs.sentry.io/api/",
+    "https://docs.sentry.io/api/auth/"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["Bearer token", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["Bearer token", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": "Confirmed OAuth2 uses authorization-code + PKCE plus a device-authorization flow for CLI/CI; legacy Basic-auth API keys are disabled for new accounts."
+  }
+}

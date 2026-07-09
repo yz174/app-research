@@ -1,0 +1,40 @@
+{
+  "id": 65,
+  "name": "Supabase",
+  "category": "Developer, Infra and Data Platforms",
+  "one_liner": "Postgres-backed backend-as-a-service with auto-generated REST/GraphQL APIs, auth, storage, and a Management API.",
+  "auth_methods": ["API key", "Bearer token", "JWT"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST", "GraphQL", "SDK-only"],
+    "breadth": "broad",
+    "notes": "PostgREST-based auto REST API per project (api key + JWT), pg_graphql for GraphQL, plus a separate Management API (personal access token, Bearer) for provisioning projects. Free tier self-serve."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Supabase publishes an official MCP server for project/DB management.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug: supabase, https://composio.dev/toolkits/supabase",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://supabase.com/docs/reference/api/introduction",
+    "https://supabase.com/docs/guides/api"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key", "Bearer token", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["API key", "Bearer token", "JWT"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": ["auth_methods (JWT confirmed as core mechanism via key-auth/PostgREST rather than OAuth2 for the data API)"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}
