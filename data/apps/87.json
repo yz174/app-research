@@ -1,0 +1,29 @@
+{
+  "id": 87,
+  "name": "Xero",
+  "category": "Finance and Fintech",
+  "one_liner": "Cloud accounting platform API for invoices, bank reconciliation, contacts, and reporting.",
+  "auth_methods": ["OAuth2"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {"type": ["REST", "Webhooks"], "breadth": "broad", "notes": "Broad Accounting/Payroll/Files API set; standard OAuth2 authorization-code flow with PKCE support for native apps; free developer app registration."},
+  "existing_mcp": "community",
+  "mcp_note": "Community Xero MCP servers exist on GitHub; no official Xero-published MCP confirmed.",
+  "composio_toolkit": "yes",
+  "composio_note": "Confirmed catalog slug 'xero' at https://composio.dev/toolkits/xero",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developer.xero.com/documentation/guides/oauth2/overview/",
+    "https://developer.xero.com/documentation/guides/oauth2/auth-flow/",
+    "https://developer.xero.com/faq/oauth2"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {"auth_methods": ["OAuth2"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-catalog"},
+    "v2": {"auth_methods": ["OAuth2"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-catalog"},
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

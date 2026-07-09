@@ -1,0 +1,29 @@
+{
+  "id": 88,
+  "name": "Brex",
+  "category": "Finance and Fintech",
+  "one_liner": "Corporate card and spend-management platform API for transactions, cards, budgets, and expenses.",
+  "auth_methods": ["Bearer token"],
+  "self_serve_vs_gated": "paid-plan-required",
+  "api_surface": {"type": ["REST"], "breadth": "moderate", "notes": "Covers cards, transactions, budgets, expenses, accounting; tokens generated from an existing Brex dashboard by an account/card admin, sent as Authorization: Bearer header. Only a production API server is offered (no public sandbox mentioned)."},
+  "existing_mcp": "official",
+  "mcp_note": "Brex publishes official MCP docs at developer.brex.com/docs/mcp.",
+  "composio_toolkit": "yes",
+  "composio_note": "Confirmed catalog slug 'brex' at https://composio.dev/toolkits/brex",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developer.brex.com/guides/authentication",
+    "https://developer.brex.com/guides/quickstart",
+    "https://developer.brex.com/docs/mcp"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {"auth_methods": ["API key", "OAuth2"], "self_serve_vs_gated": "paid-plan-required", "buildability_verdict": "build-now-catalog"},
+    "v2": {"auth_methods": ["Bearer token"], "self_serve_vs_gated": "paid-plan-required", "buildability_verdict": "build-now-catalog"},
+    "changed_fields": ["auth_methods"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

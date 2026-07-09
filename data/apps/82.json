@@ -1,0 +1,29 @@
+{
+  "id": 82,
+  "name": "Plaid",
+  "category": "Finance and Fintech",
+  "one_liner": "Bank-linking API that lets apps connect to users' bank accounts for auth, balances, and transactions.",
+  "auth_methods": ["API key"],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {"type": ["REST", "Webhooks", "SDK-only"], "breadth": "broad", "notes": "Broad REST API (Auth, Transactions, Identity, Balance, etc.) plus Plaid Link client SDKs; keys sent as client_id/secret in headers or body."},
+  "existing_mcp": "unknown",
+  "mcp_note": "No official Plaid-published MCP server found in search; unverified whether community ones exist.",
+  "composio_toolkit": "no",
+  "composio_note": "Not currently a Composio catalog toolkit (per task hint).",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "Sandbox is instantly self-serve, but production access historically requires an app review / business verification step before live credentials are unlocked.",
+  "evidence_urls": [
+    "https://plaid.com/docs/quickstart/",
+    "https://plaid.com/docs/api/products/auth/",
+    "https://plaid.com/docs/auth/"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {"auth_methods": ["API key", "OAuth2"], "self_serve_vs_gated": "self-serve-trial", "buildability_verdict": "build-now-selfserve"},
+    "v2": {"auth_methods": ["API key"], "self_serve_vs_gated": "self-serve-trial", "buildability_verdict": "build-now-selfserve"},
+    "changed_fields": ["auth_methods"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

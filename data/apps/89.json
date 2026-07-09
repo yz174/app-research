@@ -1,0 +1,28 @@
+{
+  "id": 89,
+  "name": "Ramp",
+  "category": "Finance and Fintech",
+  "one_liner": "Corporate card and spend-management platform API for transactions, bills, reimbursements, and accounting.",
+  "auth_methods": ["OAuth2"],
+  "self_serve_vs_gated": "paid-plan-required",
+  "api_surface": {"type": ["REST"], "breadth": "moderate", "notes": "Covers transactions, cards, bills, reimbursements, accounting, users, departments; OAuth2 client-credentials grant configured from an existing Ramp account's Developer settings (admin access required). Sandbox environments require account-manager approval."},
+  "existing_mcp": "unknown",
+  "mcp_note": "Third-party 'Ramp Developer' MCP-marketplace listing found (mcpmarket.com) but vendor-official status unverified.",
+  "composio_toolkit": "yes",
+  "composio_note": "Confirmed catalog slug 'ramp' at https://composio.dev/toolkits/ramp",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://docs.ramp.com/developer-api/v1/authorization",
+    "https://support.ramp.com/accessing-the-developer-api/"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {"auth_methods": ["API key", "OAuth2"], "self_serve_vs_gated": "paid-plan-required", "buildability_verdict": "build-now-catalog"},
+    "v2": {"auth_methods": ["OAuth2"], "self_serve_vs_gated": "paid-plan-required", "buildability_verdict": "build-now-catalog"},
+    "changed_fields": ["auth_methods"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

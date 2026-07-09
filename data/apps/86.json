@@ -1,0 +1,28 @@
+{
+  "id": 86,
+  "name": "QuickBooks",
+  "category": "Finance and Fintech",
+  "one_liner": "Intuit's accounting platform API for invoices, expenses, customers, and financial data.",
+  "auth_methods": ["OAuth2"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {"type": ["REST"], "breadth": "broad", "notes": "Broad Accounting API (invoices, customers, payments, reports) plus separate Payments scope; standard OAuth2 authorization-code flow, 60-min access tokens with refresh tokens."},
+  "existing_mcp": "community",
+  "mcp_note": "Community QuickBooks MCP servers exist on GitHub; no official Intuit-published MCP found.",
+  "composio_toolkit": "yes",
+  "composio_note": "Confirmed catalog slug 'quickbooks' at https://composio.dev/toolkits/quickbooks",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0",
+    "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/faq"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {"auth_methods": ["OAuth2"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-catalog"},
+    "v2": {"auth_methods": ["OAuth2"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-catalog"},
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

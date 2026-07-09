@@ -1,0 +1,49 @@
+{
+  "id": 90,
+  "name": "PitchBook",
+  "category": "Finance and Fintech",
+  "one_liner": "Private-market research platform's API for pulling deals, investors, funds, and company data on demand.",
+  "auth_methods": [
+    "API key"
+  ],
+  "self_serve_vs_gated": "partnership-or-contact-sales",
+  "api_surface": {
+    "type": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "notes": "RESTful JSON API covering deals, investors, funds, people, limited partners, service providers; sold as a standalone contract separate from the core PitchBook Platform subscription."
+  },
+  "existing_mcp": "none",
+  "mcp_note": "No MCP server found for PitchBook.",
+  "composio_toolkit": "no",
+  "composio_note": "Not currently a Composio catalog toolkit (per task hint).",
+  "buildability_verdict": "needs-outreach",
+  "blocker": "API access requires an existing PitchBook Platform subscription plus a separate standalone contract negotiated with PitchBook's Direct Data team; no public self-serve signup.",
+  "evidence_urls": [
+    "https://pitchbook.com/help/PitchBook-api",
+    "https://pitchbook.com/products/direct-access-data/api",
+    "https://pitchbook.com/products/direct-access-data"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "API key"
+      ],
+      "self_serve_vs_gated": "partnership-or-contact-sales",
+      "buildability_verdict": "needs-outreach"
+    },
+    "v2": {
+      "auth_methods": [
+        "API key"
+      ],
+      "self_serve_vs_gated": "partnership-or-contact-sales",
+      "buildability_verdict": "needs-outreach"
+    },
+    "changed_fields": [],
+    "human_checked": true,
+    "human_verdict": "correct",
+    "human_note": "Hand-scored 2026-07-09 vs primary source: PitchBook API is a separate paid data contract via sales"
+  }
+}

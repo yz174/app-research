@@ -1,0 +1,51 @@
+{
+  "id": 81,
+  "name": "Stripe",
+  "category": "Finance and Fintech",
+  "one_liner": "Payments platform API for charging cards, subscriptions, invoicing, and financial infrastructure.",
+  "auth_methods": [
+    "API key"
+  ],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": [
+      "REST",
+      "Webhooks",
+      "SDK-only"
+    ],
+    "breadth": "broad",
+    "notes": "Very broad REST API (payments, billing, connect, treasury, etc.) plus webhooks and official SDKs in many languages."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Stripe publishes an official MCP server (github.com/stripe/agent-toolkit and mcp.stripe.com).",
+  "composio_toolkit": "yes",
+  "composio_note": "Confirmed catalog slug 'stripe' at https://composio.dev/toolkits/stripe",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://docs.stripe.com/keys",
+    "https://docs.stripe.com/api/authentication",
+    "https://docs.stripe.com/get-started/api-request"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "API key"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": [
+        "API key"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [],
+    "human_checked": true,
+    "human_verdict": "correct",
+    "human_note": "Hand-scored 2026-07-09 vs primary source: Stripe free test keys; in Composio catalog"
+  }
+}

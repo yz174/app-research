@@ -1,0 +1,29 @@
+{
+  "id": 84,
+  "name": "Paygent Connect",
+  "category": "Finance and Fintech",
+  "one_liner": "Payment gateway product (NMI-powered white-label) for card/merchant transaction processing.",
+  "auth_methods": ["unknown"],
+  "self_serve_vs_gated": "unknown",
+  "api_surface": {"type": ["none-public"], "breadth": "unknown", "notes": "Could not locate independent public developer documentation for 'Paygent Connect' as a distinct product; it appears to be a white-label/reseller build on the NMI gateway (NMI itself uses merchant-id + security-key auth, gated behind a merchant/ISO contract)."},
+  "existing_mcp": "unknown",
+  "mcp_note": "No MCP server found for this product name.",
+  "composio_toolkit": "no",
+  "composio_note": "Not currently a Composio catalog toolkit (per task hint).",
+  "buildability_verdict": "needs-outreach",
+  "blocker": "No discoverable independent public API documentation or self-serve signup; underlying NMI-style gateways require a merchant/ISO contract and provisioned credentials.",
+  "evidence_urls": [
+    "https://docs.nmi.com/",
+    "https://www.nmi.com/developers/sdks-apis/",
+    "https://www.nmi.com/who-we-serve/independent-sales-iso/"
+  ],
+  "confidence": "low",
+  "verification": {
+    "v1": {"auth_methods": ["API key"], "self_serve_vs_gated": "partnership-or-contact-sales", "buildability_verdict": "needs-outreach"},
+    "v2": {"auth_methods": ["unknown"], "self_serve_vs_gated": "unknown", "buildability_verdict": "needs-outreach"},
+    "changed_fields": ["auth_methods", "self_serve_vs_gated"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}
