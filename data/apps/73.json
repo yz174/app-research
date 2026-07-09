@@ -1,0 +1,52 @@
+{
+  "id": 73,
+  "name": "Linear",
+  "category": "Productivity and Project Management",
+  "one_liner": "Issue tracking and project management tool built for software teams.",
+  "auth_methods": [
+    "OAuth2",
+    "API key"
+  ],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": [
+      "GraphQL"
+    ],
+    "breadth": "broad",
+    "notes": "GraphQL-only API (no REST). Personal API keys available even on the free plan (1,500 req/hr with a key vs 60 req/hr unauthenticated)."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Official remote server at mcp.linear.app (OAuth 2.1 with dynamic client registration), documented at linear.app/docs/mcp.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'linear' \u2014 https://composio.dev/toolkits/linear",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://linear.app/developers",
+    "https://linear.app/docs/mcp",
+    "https://linear.app/pricing"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "API key",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": [
+        "OAuth2",
+        "API key"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": 79,
+  "name": "Smartsheet",
+  "category": "Productivity and Project Management",
+  "one_liner": "Enterprise work management platform for sheets, projects, and workflow automation.",
+  "auth_methods": [
+    "OAuth2",
+    "API key"
+  ],
+  "self_serve_vs_gated": "paid-plan-required",
+  "api_surface": {
+    "type": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "notes": "REST API covering sheets, rows, reports, workspaces, webhooks; documented at developers.smartsheet.com. API access is a feature gated to Business plan and above (not on Free or Pro)."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Smartsheet MCP Server reached general availability ~March 2026 (developers.smartsheet.com/ai-mcp), with native Claude/ChatGPT/Copilot/Gemini connections. Older smartsheet-platform/smar-mcp repo is deprecated in favor of it.",
+  "composio_toolkit": "no",
+  "composio_note": "Not currently a Composio toolkit; no catalog entry found.",
+  "buildability_verdict": "buildable-with-paid",
+  "blocker": "API access is a Business-plan-or-higher feature (min 3 licensed users, ~$25/user/mo billed annually); not available on Free or Pro tiers.",
+  "evidence_urls": [
+    "https://developers.smartsheet.com",
+    "https://www.smartsheet.com/pricing",
+    "https://www.smartsheet.com/content-center/smartsheet-mcp-server-now-generally-available"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "OAuth2",
+        "API key"
+      ],
+      "self_serve_vs_gated": "paid-plan-required",
+      "buildability_verdict": "buildable-with-paid"
+    },
+    "v2": {
+      "auth_methods": [
+        "OAuth2",
+        "API key"
+      ],
+      "self_serve_vs_gated": "paid-plan-required",
+      "buildability_verdict": "buildable-with-paid"
+    },
+    "changed_fields": [],
+    "human_checked": true,
+    "human_verdict": "correct",
+    "human_note": "Hand-scored 2026-07-09 vs primary source: Smartsheet API gated to Business+ plan"
+  }
+}

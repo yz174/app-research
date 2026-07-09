@@ -1,0 +1,41 @@
+{
+  "id": 76,
+  "name": "Monday.com",
+  "category": "Productivity and Project Management",
+  "one_liner": "Work OS / GraphQL platform for building custom project and workflow management tools.",
+  "auth_methods": ["API key", "OAuth2"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["GraphQL"],
+    "breadth": "broad",
+    "notes": "Free plan (no credit card) gives instant personal API tokens and full GraphQL API access; OAuth2 used for published apps/integrations."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Official hosted server at mcp.monday.com, plus open-source package at github.com/mondaycom/mcp (monday apps MCP + monday platform MCP).",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'monday' — https://composio.dev/toolkits/monday",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developer.monday.com/api-reference/docs/authentication",
+    "https://github.com/mondaycom/mcp",
+    "https://developer.monday.com/apps/docs/plans-and-pricing"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["API key", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

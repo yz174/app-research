@@ -1,0 +1,40 @@
+{
+  "id": 75,
+  "name": "Asana",
+  "category": "Productivity and Project Management",
+  "one_liner": "Work management platform for tracking team tasks, projects, and goals.",
+  "auth_methods": ["OAuth2", "API key"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "broad",
+    "notes": "Personal access tokens self-serve via developer console on the free plan (150 req/min; 1,500 req/min on paid plans). Service accounts require Enterprise + admin provisioning."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Official remote server at mcp.asana.com/sse.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'asana' — https://composio.dev/toolkits/asana",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developers.asana.com/docs/authentication",
+    "https://developers.asana.com/docs/personal-access-token"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["OAuth2", "API key"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

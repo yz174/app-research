@@ -1,0 +1,41 @@
+{
+  "id": 74,
+  "name": "Jira",
+  "category": "Productivity and Project Management",
+  "one_liner": "Issue and project tracking tool for software and business teams, by Atlassian.",
+  "auth_methods": ["OAuth2", "Basic", "JWT"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "broad",
+    "notes": "Jira Cloud REST API v3. Free plan (up to 10 users) includes full API access with tighter rate limits than paid tiers; API tokens created self-serve via Atlassian account."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Atlassian's official remote MCP server (mcp.atlassian.com) covers Jira, Confluence, JSM, Bitbucket, and Compass via OAuth 2.1 or API tokens; GA as of Feb 2026.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'jira' — https://composio.dev/toolkits/jira",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/",
+    "https://github.com/atlassian/atlassian-mcp-server",
+    "https://www.atlassian.com/software/jira/pricing"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["OAuth2", "Basic"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["OAuth2", "Basic", "JWT"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": ["auth_methods (added JWT, used by Connect apps)"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

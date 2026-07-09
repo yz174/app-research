@@ -1,0 +1,40 @@
+{
+  "id": 78,
+  "name": "Coda",
+  "category": "Productivity and Project Management",
+  "one_liner": "Doc-based platform combining documents, spreadsheets, and lightweight apps.",
+  "auth_methods": ["API key"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "moderate",
+    "notes": "Bearer-token API (self-generated in account settings). Coda docs state the API is 'available to all of our users free of charge, in both free and paid workspaces.' Some endpoints (e.g. doc creation) require Doc Maker/Admin role."
+  },
+  "existing_mcp": "community",
+  "mcp_note": "No official Coda-published MCP found; several unofficial servers exist (orellazri/coda-mcp, TJC-LP/coda-mcp-server, vish288/mcp-coda) explicitly noted as not affiliated with Coda.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'coda' — https://composio.dev/toolkits/coda",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://coda.io/developers/apis/v1",
+    "https://github.com/orellazri/coda-mcp"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["API key"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

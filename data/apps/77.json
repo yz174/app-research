@@ -1,0 +1,41 @@
+{
+  "id": 77,
+  "name": "ClickUp",
+  "category": "Productivity and Project Management",
+  "one_liner": "All-in-one productivity platform for tasks, docs, goals, chat, and time tracking.",
+  "auth_methods": ["OAuth2", "API key"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "broad",
+    "notes": "Personal tokens (pk_ prefix) available on all plans including Free Forever (100 req/min/token); OAuth for published apps."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "ClickUp publishes an official 'ClickUp MCP' (help.clickup.com); numerous community servers also exist (taazkareem/clickup-mcp-server, hauptsacheNet/clickup-mcp, etc.).",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'clickup' — https://composio.dev/toolkits/clickup",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developer.clickup.com/",
+    "https://developer.clickup.com/docs/authentication",
+    "https://help.clickup.com/hc/en-us/sections/37731627018647-ClickUp-MCP"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["OAuth2", "API key"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

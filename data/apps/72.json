@@ -1,0 +1,41 @@
+{
+  "id": 72,
+  "name": "Airtable",
+  "category": "Productivity and Project Management",
+  "one_liner": "Cloud spreadsheet-database hybrid for building custom apps and workflows.",
+  "auth_methods": ["OAuth2", "API key"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "broad",
+    "notes": "Bases, tables, records, fields, webhooks. Free plan capped at 1,000 calls/workspace/month; personal access tokens allow up to 50 req/sec. Legacy API keys deprecated Feb 2024 in favor of PATs/OAuth2."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Official server at mcp.airtable.com (OAuth with Dynamic Client Registration); also several community servers (e.g. domdomegg/airtable-mcp-server).",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'airtable' — https://composio.dev/toolkits/airtable",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://airtable.com/developers/web/api/authentication",
+    "https://airtable.com/developers/web/api/rate-limits",
+    "https://support.airtable.com/docs/using-the-airtable-mcp-server"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["OAuth2", "API key"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": ["auth_methods (confirmed legacy API keys deprecated Feb 2024, replaced by personal access tokens)"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

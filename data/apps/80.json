@@ -1,0 +1,41 @@
+{
+  "id": 80,
+  "name": "Harvest",
+  "category": "Productivity and Project Management",
+  "one_liner": "Time tracking and invoicing tool for teams and freelancers.",
+  "auth_methods": ["OAuth2", "API key"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "moderate",
+    "notes": "Harvest API v2: personal access tokens self-serve via id.getharvest.com/developers, or OAuth2 (Authorization Code / Implicit grant) for integrations. Harvest has a genuine Free plan (1 user, 2 projects) alongside paid tiers; docs do not gate API/token creation by plan."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Harvest publishes an official 'Harvest MCP' documented at support.getharvest.com/hc/en-us/articles/46293697226381-Harvest-MCP; multiple community servers also exist (tgmclaughlin/harvest-mcp, southleft/harvest-mcp, etc.).",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'harvest' — https://composio.dev/toolkits/harvest",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+    "https://support.getharvest.com/hc/en-us/articles/46293697226381-Harvest-MCP",
+    "https://www.getharvest.com/pricing"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["OAuth2", "API key"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": ["self_serve_vs_gated (confirmed a genuine free plan exists, not just a trial)"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}
