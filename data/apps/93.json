@@ -1,0 +1,54 @@
+{
+  "id": 93,
+  "name": "Fathom",
+  "category": "AI, Research and Media-native",
+  "one_liner": "AI meeting recorder/notetaker with a self-serve REST API for transcripts, summaries, and action items.",
+  "auth_methods": [
+    "API key",
+    "OAuth2"
+  ],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": [
+      "REST"
+    ],
+    "breadth": "moderate",
+    "notes": "developers.fathom.ai \u2014 /meetings endpoint returns transcripts, summaries, action items, and (optionally) highlights; keys scoped per-user via X-Api-Key header; also supports OAuth for integrations; 60 calls/min per account."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Official MCP at api.fathom.ai/mcp (verified live, HTTP 200).",
+  "composio_toolkit": "yes",
+  "composio_note": "Confirmed real Composio toolkit \u2014 slug 'fathom' at composio.dev/toolkits/fathom (not a suspect/parent-brand match).",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developers.fathom.ai/quickstart",
+    "https://help.fathom.video/en/articles/8368641"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "API key"
+      ],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "v2": {
+      "auth_methods": [
+        "API key",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [
+      "auth_methods",
+      "self_serve_vs_gated",
+      "buildability_verdict"
+    ],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

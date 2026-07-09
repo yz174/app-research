@@ -1,0 +1,49 @@
+{
+  "id": 95,
+  "name": "Reducto",
+  "category": "AI, Research and Media-native",
+  "one_liner": "Agentic document parsing/extraction API (OCR, tables, chunking, editing) with self-serve pay-as-you-go access.",
+  "auth_methods": [
+    "API key"
+  ],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {
+    "type": [
+      "REST",
+      "SDK-only"
+    ],
+    "breadth": "broad",
+    "notes": "Parse/extract/split/edit documents across 30+ file formats via credit-based operations; official Python SDK (reducto-python-sdk); Standard tier gives 15K free credits and self-serve signup at studio.reducto.ai/auth; Growth/Enterprise tiers (custom pricing, VPC, SSO) require sales contact."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Official MCP: github.com/reductoai/mcp-server-reducto (exists) + mcp.reducto.ai/mcp (HTTP 401, live).",
+  "composio_toolkit": "no",
+  "composio_note": "Not a Composio toolkit (per catalog check).",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://docs.reducto.ai/",
+    "https://reducto.ai/pricing"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "API key"
+      ],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "v2": {
+      "auth_methods": [
+        "API key"
+      ],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "changed_fields": [],
+    "human_checked": true,
+    "human_verdict": "correct",
+    "human_note": "Hand-scored 2026-07-09 vs primary source: Reducto self-serve, 15k free credits then pay-as-you-go"
+  }
+}

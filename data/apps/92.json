@@ -1,0 +1,41 @@
+{
+  "id": 92,
+  "name": "Otter AI",
+  "category": "AI, Research and Media-native",
+  "one_liner": "AI meeting transcription/notes app; has a Bearer-token REST API but it's Enterprise-only and manually enabled.",
+  "auth_methods": ["Bearer token"],
+  "self_serve_vs_gated": "admin-approval",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "moderate",
+    "notes": "Public API covers Channels and Conversations with cursor-based pagination; Enterprise plan only, rate-limited to 10 req/s, key created via Integrations > Developer tab once enabled. Also has a separate official MCP Server for connecting Otter meeting data to Claude/ChatGPT."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Official Otter MCP Server documented at help.otter.ai — lets Claude/ChatGPT/other MCP clients search meeting transcripts and generate content from Otter data. Distinct from the REST Public API.",
+  "composio_toolkit": "no",
+  "composio_note": "Not a Composio toolkit (per catalog check).",
+  "buildability_verdict": "needs-outreach",
+  "blocker": "The REST Public API is restricted to Enterprise customers and must be manually enabled by an Otter account manager — no self-serve signup or key generation for non-Enterprise users.",
+  "evidence_urls": [
+    "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API",
+    "https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server",
+    "https://help.otter.ai/hc/en-us/articles/4412365535895-Does-Otter-offer-an-open-API"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key"],
+      "self_serve_vs_gated": "paid-plan-required",
+      "buildability_verdict": "buildable-with-paid"
+    },
+    "v2": {
+      "auth_methods": ["Bearer token"],
+      "self_serve_vs_gated": "admin-approval",
+      "buildability_verdict": "needs-outreach"
+    },
+    "changed_fields": ["auth_methods", "self_serve_vs_gated", "buildability_verdict"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": 94,
+  "name": "Consensus",
+  "category": "AI, Research and Media-native",
+  "one_liner": "AI search engine for peer-reviewed research papers, offering a paid, application/waitlist-gated Search API.",
+  "auth_methods": [
+    "unknown"
+  ],
+  "self_serve_vs_gated": "partnership-or-contact-sales",
+  "api_surface": {
+    "type": [
+      "REST"
+    ],
+    "breadth": "narrow",
+    "notes": "Quick Search API returns top 20 relevant papers per query with citation counts, publish dates, study-design filters; OpenAPI-documented reference at docs.consensus.app/reference. Access is by application only / waitlist, pricing from $0.10/call plus a platform fee. A Consensus MCP is also documented."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Official Consensus MCP documented at docs.consensus.app/docs/mcp.",
+  "composio_toolkit": "no",
+  "composio_note": "Not a Composio toolkit (per catalog check).",
+  "buildability_verdict": "needs-outreach",
+  "blocker": "API access is application/waitlist-only, tied to custom Enterprise/Team quotes \u2014 no self-serve signup or immediate key issuance found.",
+  "evidence_urls": [
+    "https://docs.consensus.app/reference",
+    "https://consensus.app/home/api/"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "API key"
+      ],
+      "self_serve_vs_gated": "closed-no-public-api",
+      "buildability_verdict": "blocked-no-api"
+    },
+    "v2": {
+      "auth_methods": [
+        "unknown"
+      ],
+      "self_serve_vs_gated": "partnership-or-contact-sales",
+      "buildability_verdict": "needs-outreach"
+    },
+    "changed_fields": [
+      "auth_methods",
+      "self_serve_vs_gated",
+      "buildability_verdict"
+    ],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

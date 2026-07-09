@@ -1,0 +1,40 @@
+{
+  "id": 91,
+  "name": "NotebookLM",
+  "category": "AI, Research and Media-native",
+  "one_liner": "Google's AI research notebook that summarizes docs; a public API exists only for the separate paid Enterprise product.",
+  "auth_methods": ["OAuth2"],
+  "self_serve_vs_gated": "paid-plan-required",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "narrow",
+    "notes": "NotebookLM Enterprise API (Preview) under Google Cloud Gemini Enterprise — create notebooks, add/manage sources, generate audio overviews. Requires GCP project + IAM role ('Cloud NotebookLM User') + enterprise licensing. The free consumer NotebookLM product (notebooklm.google.com) has no public API. A separate standalone Podcast API is deprecated and closed to new customers."
+  },
+  "existing_mcp": "community",
+  "mcp_note": "No official MCP server found. Unofficial community wrappers exist on GitHub: notebooklm-py, nblm-rs (Rust/Python client for NotebookLM Enterprise), notebooklm-rest-api.",
+  "composio_toolkit": "no",
+  "composio_note": "Catalog 'gemini' slug is a SUSPECT match — it corresponds to Google's parent Gemini API/brand, not the NotebookLM product specifically. No dedicated NotebookLM toolkit was confirmed in Composio's catalog.",
+  "buildability_verdict": "buildable-with-paid",
+  "blocker": "Only exposed as NotebookLM Enterprise (Preview) under Google Cloud/Gemini Enterprise, requiring a GCP project, IAM setup, and enterprise licensing — the widely-used free consumer product has no API at all.",
+  "evidence_urls": [
+    "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
+    "https://autocontentapi.com/blog/does-notebooklm-have-an-api"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": ["unknown"],
+      "self_serve_vs_gated": "closed-no-public-api",
+      "buildability_verdict": "blocked-no-api"
+    },
+    "v2": {
+      "auth_methods": ["OAuth2"],
+      "self_serve_vs_gated": "paid-plan-required",
+      "buildability_verdict": "buildable-with-paid"
+    },
+    "changed_fields": ["auth_methods", "self_serve_vs_gated", "buildability_verdict"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": 97,
+  "name": "Higgsfield",
+  "category": "AI, Research and Media-native",
+  "one_liner": "AI video/image generation platform with a self-serve Cloud REST API plus separate MCP/CLI agent tooling.",
+  "auth_methods": ["API key"],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {
+    "type": ["REST", "CLI", "MCP-only"],
+    "breadth": "moderate",
+    "notes": "cloud.higgsfield.ai is a self-serve REST platform (sign-up page, official Python SDK, key+secret auth via HF_API_KEY/HF_API_SECRET) for text-to-video, image-to-video, and 'Soul Mode' generation. Separately, higgsfield.ai/cli is an MCP-based agent tool (browser login via `higgsfield auth login`, no API keys) that shares the same platform credit system as the consumer app (Free/Creator/Studio plans, Starter paid tier $15/mo)."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Official Higgsfield CLI/MCP server (higgsfield.ai/cli, higgsfield.ai/mcp) for agent-based image/video generation, distinct from the Cloud REST API.",
+  "composio_toolkit": "no",
+  "composio_note": "Not a Composio toolkit (per catalog check).",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://cloud.higgsfield.ai/",
+    "https://github.com/higgsfield-ai/higgsfield-client",
+    "https://higgsfield.ai/cli"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key"],
+      "self_serve_vs_gated": "paid-plan-required",
+      "buildability_verdict": "buildable-with-paid"
+    },
+    "v2": {
+      "auth_methods": ["API key"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "changed_fields": ["self_serve_vs_gated", "buildability_verdict"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": 98,
+  "name": "Mermaid CLI",
+  "category": "AI, Research and Media-native",
+  "one_liner": "Open-source Node.js command-line tool that renders Mermaid diagram definitions to SVG/PNG/PDF.",
+  "auth_methods": ["none-public"],
+  "self_serve_vs_gated": "closed-no-public-api",
+  "api_surface": {
+    "type": ["CLI"],
+    "breadth": "none-public",
+    "notes": "@mermaid-js/mermaid-cli is a local CLI (and Node.js library, e.g. `run(\"input.mmd\", \"output.svg\")`) — takes a Mermaid definition file and outputs SVG/PNG/PDF. No hosted REST service, no auth. (A separate, unrelated third-party project, mermaid.ink, offers a public HTTP image-rendering API but is not part of mermaid-cli itself.)"
+  },
+  "existing_mcp": "none",
+  "mcp_note": "No MCP server found for mermaid-cli itself.",
+  "composio_toolkit": "no",
+  "composio_note": "Not a Composio toolkit; there is no API surface to wrap.",
+  "buildability_verdict": "blocked-no-api",
+  "blocker": "It is a local CLI/library only (MIT-licensed, distributed via npm/Docker), with no hosted REST API to call.",
+  "evidence_urls": [
+    "https://github.com/mermaid-js/mermaid-cli"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["none-public"],
+      "self_serve_vs_gated": "closed-no-public-api",
+      "buildability_verdict": "blocked-no-api"
+    },
+    "v2": {
+      "auth_methods": ["none-public"],
+      "self_serve_vs_gated": "closed-no-public-api",
+      "buildability_verdict": "blocked-no-api"
+    },
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

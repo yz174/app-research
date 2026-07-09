@@ -1,0 +1,48 @@
+{
+  "id": 99,
+  "name": "YouTube Transcript",
+  "category": "AI, Research and Media-native",
+  "one_liner": "Third-party REST API (transcriptapi.com) for fetching YouTube video transcripts, search, channels, and playlists.",
+  "auth_methods": [
+    "API key"
+  ],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": [
+      "REST"
+    ],
+    "breadth": "narrow",
+    "notes": "Transcript, search, channel, and playlist endpoints; Bearer API key (sk_ prefix) issued on signup; credit-based pricing, 100 free credits with no card required; channel-resolve/latest endpoints are free."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Official MCP at transcriptapi.com/mcp (HTTP 401, live).",
+  "composio_toolkit": "no",
+  "composio_note": "Catalog 'youtube' slug is a SUSPECT match \u2014 it corresponds to the parent YouTube/Google Data API toolkit, not this third-party transcriptapi.com product. Confirmed distinct; composio_toolkit=no for this specific product.",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://transcriptapi.com/",
+    "https://transcriptapi.com/blog/youtube-transcript-api-complete-developer-guide"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "API key"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "v2": {
+      "auth_methods": [
+        "API key"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

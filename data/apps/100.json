@@ -1,0 +1,52 @@
+{
+  "id": 100,
+  "name": "Grain",
+  "category": "AI, Research and Media-native",
+  "one_liner": "AI meeting recorder and highlight-sharing tool with an OAuth2/token REST API gated to Business+ plans.",
+  "auth_methods": [
+    "OAuth2",
+    "Bearer token"
+  ],
+  "self_serve_vs_gated": "paid-plan-required",
+  "api_surface": {
+    "type": [
+      "REST"
+    ],
+    "breadth": "moderate",
+    "notes": "developers.grain.com supports OAuth2 (Authorization Code + PKCE) for third-party apps, plus user-level Personal Access Tokens and workspace-wide Workspace Access Tokens generated in Settings > Integrations; covers recordings, tags, action items, video upload; 300 requests/min; Public-Api-Version header required."
+  },
+  "existing_mcp": "none",
+  "mcp_note": "No MCP server found: github.com/grainhq/mcp -> 404; MCP Registry returns only a false-positive (unrelated 'purplegrain'). Downgraded unknown -> none.",
+  "composio_toolkit": "no",
+  "composio_note": "Not a Composio toolkit (per catalog check).",
+  "buildability_verdict": "buildable-with-paid",
+  "blocker": "API/integration access is only available on Business or Enterprise workspace plans \u2014 not available on Free or Starter plans.",
+  "evidence_urls": [
+    "https://developers.grain.com/",
+    "https://grain.com/pricing"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "API key"
+      ],
+      "self_serve_vs_gated": "paid-plan-required",
+      "buildability_verdict": "buildable-with-paid"
+    },
+    "v2": {
+      "auth_methods": [
+        "OAuth2",
+        "Bearer token"
+      ],
+      "self_serve_vs_gated": "paid-plan-required",
+      "buildability_verdict": "buildable-with-paid"
+    },
+    "changed_fields": [
+      "auth_methods"
+    ],
+    "human_checked": true,
+    "human_verdict": "correct",
+    "human_note": "Hand-scored 2026-07-09 vs primary source: Grain API tokens self-gen but access plan-gated (Business+); docs fetched"
+  }
+}

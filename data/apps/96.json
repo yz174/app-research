@@ -1,0 +1,50 @@
+{
+  "id": 96,
+  "name": "Devin",
+  "category": "AI, Research and Media-native",
+  "one_liner": "Cognition's autonomous AI software engineer, with a Bearer-token REST API for Teams/Enterprise organizations.",
+  "auth_methods": [
+    "Bearer token"
+  ],
+  "self_serve_vs_gated": "paid-plan-required",
+  "api_surface": {
+    "type": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "notes": "v3 API \u2014 organizations/* endpoints for sessions, knowledge, playbooks, secrets; enterprise/* endpoints for cross-org analytics, audit logs, billing. Auth via admin-issued service-user keys (prefix cog_) with RBAC. v2 API is deprecated."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Official docs-MCP at docs.devin.ai/mcp (HTTP 405, live). CAVEAT: docs search only, not session-control; driving Devin sessions is community-MCP territory.",
+  "composio_toolkit": "no",
+  "composio_note": "Not a Composio toolkit (per catalog check).",
+  "buildability_verdict": "buildable-with-paid",
+  "blocker": "API keys are admin-issued to service users under a paid Teams or Enterprise plan \u2014 no free self-serve tier.",
+  "evidence_urls": [
+    "https://docs.devin.ai/api-reference/overview",
+    "https://docs.devin.ai/api-reference/getting-started/enterprise-quickstart"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "API key"
+      ],
+      "self_serve_vs_gated": "paid-plan-required",
+      "buildability_verdict": "buildable-with-paid"
+    },
+    "v2": {
+      "auth_methods": [
+        "Bearer token"
+      ],
+      "self_serve_vs_gated": "paid-plan-required",
+      "buildability_verdict": "buildable-with-paid"
+    },
+    "changed_fields": [
+      "auth_methods"
+    ],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}
