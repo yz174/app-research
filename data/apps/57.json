@@ -1,0 +1,28 @@
+{
+  "id": 57,
+  "name": "Bright Data",
+  "category": "Data, SEO and Scraping",
+  "one_liner": "Web data platform providing proxies, scraping/unlocker APIs, and infrastructure for large-scale web data collection.",
+  "auth_methods": ["Bearer token", "Basic"],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {"type": ["REST"], "breadth": "broad", "notes": "API key (Bearer) for REST/automation, or proxy username/password ('native access') for direct proxy connections; official hosted MCP server with a free tier (5,000 requests/month, no credit card); large-volume/enterprise use routes to contact sales."},
+  "existing_mcp": "official",
+  "mcp_note": "Official Bright Data MCP server (github.com/brightdata/brightdata-mcp, MIT licensed), hosted at mcp.brightdata.com; free tier ~5,000 credits/month.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'brightdata', https://composio.dev/toolkits/brightdata",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://brightdata.com/pricing",
+    "https://docs.brightdata.com/api-reference/authentication"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {"auth_methods": ["API key"], "self_serve_vs_gated": "needs-outreach", "buildability_verdict": "needs-outreach"},
+    "v2": {"auth_methods": ["Bearer token", "Basic"], "self_serve_vs_gated": "self-serve-trial", "buildability_verdict": "build-now-catalog"},
+    "changed_fields": ["auth_methods", "self_serve_vs_gated", "buildability_verdict"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

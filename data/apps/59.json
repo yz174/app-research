@@ -1,0 +1,28 @@
+{
+  "id": 59,
+  "name": "Waterfall.io",
+  "category": "Data, SEO and Scraping",
+  "one_liner": "B2B contact/company data aggregator unifying 30+ data vendors behind one Prospector/Enrichment API.",
+  "auth_methods": ["API key"],
+  "self_serve_vs_gated": "partnership-or-contact-sales",
+  "api_surface": {"type": ["REST"], "breadth": "moderate", "notes": "Prospector API, Contact Enrichment API, Phone Enrichment API, Job Changes API; docs at docs.waterfall.io with cURL/Python/Node examples; usage-based pricing, no published self-serve pricing/signup."},
+  "existing_mcp": "none",
+  "mcp_note": "No MCP server found; searches only surfaced the unrelated 'Waterfall' Minecraft proxy project.",
+  "composio_toolkit": "no",
+  "composio_note": "not present in Composio catalog",
+  "buildability_verdict": "needs-outreach",
+  "blocker": "No public self-serve signup or published pricing; the marketing site only offers a 'Book a Call' CTA for onboarding, implying sales-assisted account setup despite documented endpoints.",
+  "evidence_urls": [
+    "https://www.waterfall.io/",
+    "https://docs.waterfall.io/"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {"auth_methods": ["unknown"], "self_serve_vs_gated": "unknown", "buildability_verdict": "needs-outreach"},
+    "v2": {"auth_methods": ["API key"], "self_serve_vs_gated": "partnership-or-contact-sales", "buildability_verdict": "needs-outreach"},
+    "changed_fields": ["auth_methods", "self_serve_vs_gated"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

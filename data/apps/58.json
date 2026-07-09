@@ -1,0 +1,27 @@
+{
+  "id": 58,
+  "name": "Sherlock",
+  "category": "Data, SEO and Scraping",
+  "one_liner": "Open-source CLI tool that hunts usernames across 400+ social networks; no hosted API.",
+  "auth_methods": ["none-public"],
+  "self_serve_vs_gated": "closed-no-public-api",
+  "api_surface": {"type": ["CLI"], "breadth": "none-public", "notes": "Python CLI tool distributed via pip/pipx/Docker/OS package managers; no REST endpoint or hosted service; run locally or self-hosted."},
+  "existing_mcp": "community",
+  "mcp_note": "Unofficial community wrappers exist (e.g. github.com/Burnsedia/sherlock-mcp, a FastMCP wrapper), but Sherlock itself is an open-source project with no vendor or official hosted MCP/API.",
+  "composio_toolkit": "no",
+  "composio_note": "not present in Composio catalog",
+  "buildability_verdict": "blocked-no-api",
+  "blocker": "No REST/programmatic API of any kind - it is a locally-run CLI tool only.",
+  "evidence_urls": [
+    "https://github.com/sherlock-project/sherlock"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {"auth_methods": ["none-public"], "self_serve_vs_gated": "closed-no-public-api", "buildability_verdict": "blocked-no-api"},
+    "v2": {"auth_methods": ["none-public"], "self_serve_vs_gated": "closed-no-public-api", "buildability_verdict": "blocked-no-api"},
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

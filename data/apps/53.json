@@ -1,0 +1,29 @@
+{
+  "id": 53,
+  "name": "Ahrefs",
+  "category": "Data, SEO and Scraping",
+  "one_liner": "SEO toolset (backlinks, keywords, rank tracking, site audits) with a REST API on eligible paid plans.",
+  "auth_methods": ["API key"],
+  "self_serve_vs_gated": "paid-plan-required",
+  "api_surface": {"type": ["REST"], "breadth": "broad", "notes": "Unit-based pricing (min 50 units/request) on top of plan's included allowance; limited free test queries for non-eligible plans; also a hosted MCP server for Lite+ plans."},
+  "existing_mcp": "official",
+  "mcp_note": "Official Ahrefs MCP server (github.com/ahrefs/ahrefs-mcp-server); remote hosted server available to Lite plan and above, consumes Integration API units from the subscription.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'ahrefs', https://composio.dev/toolkits/ahrefs",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://docs.ahrefs.com/",
+    "https://docs.ahrefs.com/en/api/docs/api-keys-creation-and-management",
+    "https://docs.ahrefs.com/en/api/docs/introduction"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {"auth_methods": ["API key"], "self_serve_vs_gated": "paid-plan-required", "buildability_verdict": "buildable-with-paid"},
+    "v2": {"auth_methods": ["API key"], "self_serve_vs_gated": "paid-plan-required", "buildability_verdict": "build-now-catalog"},
+    "changed_fields": ["buildability_verdict"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

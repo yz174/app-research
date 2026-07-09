@@ -1,0 +1,28 @@
+{
+  "id": 52,
+  "name": "SE Ranking",
+  "category": "Data, SEO and Scraping",
+  "one_liner": "All-in-one SEO platform (rank tracking, keyword research, backlinks, audits) with a REST API.",
+  "auth_methods": ["API key"],
+  "self_serve_vs_gated": "paid-plan-required",
+  "api_surface": {"type": ["REST"], "breadth": "moderate", "notes": "REST endpoints with Postman collection, up to 10 req/sec; also has a hosted MCP server (180+ tools) included with subscription."},
+  "existing_mcp": "official",
+  "mcp_note": "Official hosted MCP server at seranking.com/mcp.html, included in every SE Ranking subscription; works with Claude, Cursor, VS Code, etc.",
+  "composio_toolkit": "no",
+  "composio_note": "not present in Composio catalog",
+  "buildability_verdict": "buildable-with-paid",
+  "blocker": "API access requires a paid SE Ranking subscription (Core $129/mo, Growth $279/mo) or a standalone pay-as-you-go add-on ($50 minimum deposit); no free standalone API key.",
+  "evidence_urls": [
+    "https://seranking.com/api.html",
+    "https://seranking.com/mcp.html"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {"auth_methods": ["API key"], "self_serve_vs_gated": "paid-plan-required", "buildability_verdict": "buildable-with-paid"},
+    "v2": {"auth_methods": ["API key"], "self_serve_vs_gated": "paid-plan-required", "buildability_verdict": "buildable-with-paid"},
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

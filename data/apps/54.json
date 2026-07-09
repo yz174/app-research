@@ -1,0 +1,28 @@
+{
+  "id": 54,
+  "name": "MrScraper",
+  "category": "Data, SEO and Scraping",
+  "one_liner": "AI-powered web scraping platform with REST API, SDKs, and a no-code workflow builder.",
+  "auth_methods": ["API key", "Bearer token"],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {"type": ["REST", "SDK-only"], "breadth": "moderate", "notes": "AI-powered scraper, manual workflow builder, bulk scraping, Python/Node SDKs, webhooks, Zapier/n8n integrations, official MCP server."},
+  "existing_mcp": "official",
+  "mcp_note": "MrScraper documentation includes a dedicated 'MCP Server' section (docs.mrscraper.com) exposing the scraping API to MCP clients.",
+  "composio_toolkit": "no",
+  "composio_note": "not present in Composio catalog",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "none - self-serve signup at v3.app.mrscraper.com, API key/token issued from the Playground; exact free-credit amount not confirmed in docs.",
+  "evidence_urls": [
+    "https://docs.mrscraper.com/",
+    "https://docs.mrscraper.com/docs/getting-started/quickstart"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {"auth_methods": ["API key"], "self_serve_vs_gated": "self-serve-trial", "buildability_verdict": "build-now-selfserve"},
+    "v2": {"auth_methods": ["API key", "Bearer token"], "self_serve_vs_gated": "self-serve-trial", "buildability_verdict": "build-now-selfserve"},
+    "changed_fields": ["auth_methods"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

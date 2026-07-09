@@ -1,0 +1,51 @@
+{
+  "id": 56,
+  "name": "Firecrawl",
+  "category": "Data, SEO and Scraping",
+  "one_liner": "LLM-ready web scraping/crawling API that converts websites into clean markdown or structured data.",
+  "auth_methods": [
+    "Bearer token"
+  ],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": [
+      "REST"
+    ],
+    "breadth": "moderate",
+    "notes": "Scrape/crawl/map/search/extract endpoints; credit-based usage; official MCP server via 'npx firecrawl-mcp'."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Official Firecrawl MCP server (github.com/firecrawl/firecrawl-mcp-server), works with Claude Code, Cursor, Windsurf, etc.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'firecrawl', https://composio.dev/toolkits/firecrawl",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://www.firecrawl.dev/pricing",
+    "https://docs.firecrawl.dev/api-reference/introduction"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "API key"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "v2": {
+      "auth_methods": [
+        "Bearer token"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [
+      "auth_methods",
+      "buildability_verdict"
+    ],
+    "human_checked": true,
+    "human_verdict": "correct",
+    "human_note": "Hand-scored 2026-07-09 vs primary source: Firecrawl free tier self-serve; in Composio catalog"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": 55,
+  "name": "Apify",
+  "category": "Data, SEO and Scraping",
+  "one_liner": "Web scraping & automation platform (Actors) with a REST API, generous free tier, and thousands of ready-made scrapers.",
+  "auth_methods": ["Bearer token", "OAuth2"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {"type": ["REST", "SDK-only"], "breadth": "broad", "notes": "RESTful HTTP API plus Node.js/Python client libraries; also supports agentic payments (x402/Skyfire); official hosted MCP server with OAuth at mcp.apify.com."},
+  "existing_mcp": "official",
+  "mcp_note": "Official Apify MCP server (github.com/apify/apify-mcp-server), hosted at mcp.apify.com, supports OAuth and thousands of Actors as tools.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'apify', https://composio.dev/toolkits/apify",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://docs.apify.com/api/v2",
+    "https://apify.com/pricing"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {"auth_methods": ["API key"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-selfserve"},
+    "v2": {"auth_methods": ["Bearer token", "OAuth2"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-catalog"},
+    "changed_fields": ["auth_methods", "buildability_verdict"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}
