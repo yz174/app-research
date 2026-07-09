@@ -1,0 +1,32 @@
+{
+  "description": "Per-app research record. One file per app at data/apps/<id>.json. All enum values are closed sets so results cluster cleanly.",
+  "fields": {
+    "id": "int 1-100",
+    "name": "string",
+    "category": "string (one of the 10 brief categories)",
+    "one_liner": "string: what the product does, <=120 chars",
+    "auth_methods": "array of: OAuth2 | API key | Basic | Bearer token | JWT | HMAC-signed | AWS SigV4 | mTLS | none-public | unknown",
+    "self_serve_vs_gated": "one of: self-serve-free | self-serve-trial | paid-plan-required | admin-approval | partnership-or-contact-sales | closed-no-public-api | unknown",
+    "api_surface": {
+      "type": "array of: REST | GraphQL | gRPC | SOAP | Webhooks | SDK-only | CLI | MCP-only | none-public",
+      "breadth": "one of: broad | moderate | narrow | none-public | unknown",
+      "notes": "string: short note on scope / versioning"
+    },
+    "existing_mcp": "one of: official | community | none | unknown  (+ optional note in mcp_note)",
+    "mcp_note": "string, optional",
+    "composio_toolkit": "one of: yes | no | unknown",
+    "composio_note": "string, optional: tool count / slug if known",
+    "buildability_verdict": "one of: build-now-catalog (already in Composio) | build-now-selfserve (public API, get key free/trial) | buildable-with-paid | needs-outreach (partnership/sales/admin) | blocked-no-api",
+    "blocker": "string: the single main blocker, or 'none'",
+    "evidence_urls": "array of canonical doc/pricing URLs backing the answers",
+    "confidence": "one of: high | medium | low",
+    "verification": {
+      "v1": "object: the agent's FIRST-PASS answers from prior knowledge only (before fetching docs) for the key fields {auth_methods, self_serve_vs_gated, buildability_verdict}",
+      "v2": "object: CORRECTED answers after fetching real docs (same key fields)",
+      "changed_fields": "array of field names that changed v1->v2",
+      "human_checked": "bool",
+      "human_verdict": "one of: correct | partly-wrong | wrong | unset",
+      "human_note": "string, optional"
+    }
+  }
+}
