@@ -1,0 +1,41 @@
+{
+  "id": 21,
+  "name": "Slack",
+  "category": "Communications and Messaging",
+  "one_liner": "Team messaging platform API for channels, DMs, bots, and workflow automation",
+  "auth_methods": ["OAuth2", "Bearer token"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST", "Webhooks"],
+    "breadth": "broad",
+    "notes": "Web API (REST) for messaging/channels/users, Events API via webhooks, Socket Mode for real-time; app creation and OAuth tokens are free and self-serve at api.slack.com/apps"
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Slack (Salesforce) published its own enterprise-grade MCP server, announced Dreamforce Oct 2025, GA Feb 2026 (docs.slack.dev/ai/slack-mcp-server). Earlier community/reference Slack server existed in the now-archived modelcontextprotocol/servers repo but was not Slack-published.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'slack' (https://composio.dev/toolkits/slack) — confirmed exact product match",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://docs.slack.dev/quickstart",
+    "https://api.slack.com/authentication/basics",
+    "https://docs.slack.dev/ai/slack-mcp-server/"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["OAuth2", "Bearer token"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": ["auth_methods (added Bearer token token types xoxb/xapp)"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

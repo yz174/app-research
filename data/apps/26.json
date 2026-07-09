@@ -1,0 +1,40 @@
+{
+  "id": 26,
+  "name": "Discord",
+  "category": "Communications and Messaging",
+  "one_liner": "Chat/voice community platform API for bots, OAuth2 login, and real-time gateway events",
+  "auth_methods": ["OAuth2", "Bearer token"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST", "Webhooks"],
+    "breadth": "broad",
+    "notes": "REST API plus real-time Gateway (WebSocket) and incoming webhooks; bot tokens and OAuth2 client credentials created free at the Discord Developer Portal"
+  },
+  "existing_mcp": "community",
+  "mcp_note": "multiple third-party MCP servers exist on GitHub/npm (e.g. discord-mcp variants); no official Discord-published MCP server found",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'discord' (https://composio.dev/toolkits/discord) — confirmed exact match",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://docs.discord.com/developers/topics/oauth2",
+    "https://discord.com/developers/docs/social-sdk/authentication.html"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["OAuth2", "Bearer token"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["OAuth2", "Bearer token"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

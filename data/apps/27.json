@@ -1,0 +1,40 @@
+{
+  "id": 27,
+  "name": "Telegram",
+  "category": "Communications and Messaging",
+  "one_liner": "Messaging app with a free Bot API for sending/receiving messages and building bots",
+  "auth_methods": ["API key"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "broad",
+    "notes": "Bot API accessed via https://api.telegram.org/bot<token>/METHOD; token obtained instantly and free via @BotFather; also lower-level MTProto API for full client functionality"
+  },
+  "existing_mcp": "community",
+  "mcp_note": "numerous community/third-party MCP servers on GitHub for Telegram (bot API and MTProto based); no official Telegram-published MCP found",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'telegram' (https://composio.dev/toolkits/telegram) — confirmed exact match",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://core.telegram.org/bots/api",
+    "https://core.telegram.org/api/bots"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["API key"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

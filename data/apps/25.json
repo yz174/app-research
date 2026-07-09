@@ -1,0 +1,40 @@
+{
+  "id": 25,
+  "name": "Pumble",
+  "category": "Communications and Messaging",
+  "one_liner": "Free team chat app with an API addon for sending messages and reading channels",
+  "auth_methods": ["API key"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "narrow",
+    "notes": "API is delivered via an installable 'API addon' (Swagger docs at pumble-api-keys.addons.marketplace.cake.com/api-docs); covers messages, reactions, channels/DMs listing; rate limit 1000 req/min/user; also a Node.js SDK ('pumble-sdk')"
+  },
+  "existing_mcp": "none",
+  "mcp_note": "no official or community MCP server found for Pumble",
+  "composio_toolkit": "no",
+  "composio_note": "not present in Composio catalog per pre-check",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+    "https://pumble-api-keys.addons.marketplace.cake.com/api-docs/"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": ["unknown"],
+      "self_serve_vs_gated": "unknown",
+      "buildability_verdict": "needs-outreach"
+    },
+    "v2": {
+      "auth_methods": ["API key"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "changed_fields": ["auth_methods", "self_serve_vs_gated", "buildability_verdict"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": 28,
+  "name": "WhatsApp Business",
+  "category": "Communications and Messaging",
+  "one_liner": "Meta's Cloud API for sending/receiving WhatsApp business messages and managing templates",
+  "auth_methods": ["OAuth2", "Bearer token"],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {
+    "type": ["REST", "Webhooks"],
+    "breadth": "broad",
+    "notes": "WhatsApp Cloud API (Graph API v23.0) — messaging, webhooks for delivery/status, business/phone-number management; temporary tokens + test number are free/instant, but permanent production tokens require creating a system user and completing Meta Business verification"
+  },
+  "existing_mcp": "community",
+  "mcp_note": "many community MCP servers exist (e.g. lharries/whatsapp-mcp using WhatsApp Web multidevice protocol, msaelices/whatsapp-mcp-server using the Business API via GreenAPI); no official Meta-published MCP server found",
+  "composio_toolkit": "yes",
+  "composio_note": "slug 'whatsapp' (https://composio.dev/toolkits/whatsapp) — confirmed exact match",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": ["OAuth2", "Bearer token"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["OAuth2", "Bearer token"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

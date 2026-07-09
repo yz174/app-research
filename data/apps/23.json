@@ -1,0 +1,40 @@
+{
+  "id": 23,
+  "name": "Zoho Cliq",
+  "category": "Communications and Messaging",
+  "one_liner": "Team chat and messaging platform with REST API for bots, messages, and channels",
+  "auth_methods": ["OAuth2"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST", "Webhooks"],
+    "breadth": "moderate",
+    "notes": "REST API (v2 and v3, v3 recommended) covering bots, slash commands, message actions, widgets, schedulers; also supports incoming webhook bot handlers; OAuth token required as request header only"
+  },
+  "existing_mcp": "unknown",
+  "mcp_note": "no clear official or notable community MCP server found for Zoho Cliq specifically (distinct from broader Zoho ecosystem)",
+  "composio_toolkit": "no",
+  "composio_note": "SUSPECT match confirmed: Composio catalog entry for id 23 uses slug 'zoho' which points to the 'Zoho CRM' toolkit (https://composio.dev/toolkits/zoho), a different Zoho product — not an actual Zoho Cliq integration",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://www.zoho.com/cliq/help/restapi/v3/introduction/",
+    "https://www.zoho.com/cliq/help/platform/bot-incomingwebhookhandler.html"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": ["OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "v2": {
+      "auth_methods": ["OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "changed_fields": ["composio_toolkit confirmed as 'no' — catalog match was to parent brand's Zoho CRM toolkit, not Cliq"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

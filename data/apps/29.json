@@ -1,0 +1,53 @@
+{
+  "id": 29,
+  "name": "Aircall",
+  "category": "Communications and Messaging",
+  "one_liner": "Cloud call-center/phone system API for calls, numbers, and CTI integrations",
+  "auth_methods": [
+    "OAuth2",
+    "Basic"
+  ],
+  "self_serve_vs_gated": "paid-plan-required",
+  "api_surface": {
+    "type": [
+      "REST"
+    ],
+    "breadth": "moderate",
+    "notes": "REST API at api.aircall.io/v1; OAuth2 (client_id/secret) for technology partners building multi-tenant apps, or Basic Auth (api_id/api_token, Base64) for individual customers self-generating keys in company settings; 120 req/min rate limit"
+  },
+  "existing_mcp": "none",
+  "mcp_note": "no official or notable community MCP server found for Aircall",
+  "composio_toolkit": "no",
+  "composio_note": "not present in Composio catalog per pre-check",
+  "buildability_verdict": "buildable-with-paid",
+  "blocker": "Aircall has no free tier \u2014 cheapest plan (Essentials) is $30/user/month with a 3-license minimum; API access is bundled into paid plans only",
+  "evidence_urls": [
+    "https://developer.aircall.io/api-references/",
+    "https://aircall.io/pricing/"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "OAuth2",
+        "API key"
+      ],
+      "self_serve_vs_gated": "paid-plan-required",
+      "buildability_verdict": "buildable-with-paid"
+    },
+    "v2": {
+      "auth_methods": [
+        "OAuth2",
+        "Basic"
+      ],
+      "self_serve_vs_gated": "paid-plan-required",
+      "buildability_verdict": "buildable-with-paid"
+    },
+    "changed_fields": [
+      "auth_methods (customer auth is Basic Auth with api_id/api_token, not a bare API key)"
+    ],
+    "human_checked": true,
+    "human_verdict": "correct",
+    "human_note": "Hand-scored 2026-07-09 vs primary source: Aircall: no free tier, API on paid plans"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": 30,
+  "name": "Vonage",
+  "category": "Communications and Messaging",
+  "one_liner": "Programmable communications APIs (SMS, voice, video) with free trial credit",
+  "auth_methods": ["API key", "JWT", "Basic"],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {
+    "type": ["REST", "SDK-only"],
+    "breadth": "broad",
+    "notes": "REST APIs with OAS3 specs, plus multi-language server SDKs and a CLI; Basic Auth (API key/secret) for simple calls, JWT required for webhooks; free credit granted on signup, pay-as-you-go/top-up afterward"
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Vonage publishes an official documentation MCP server (github.com/Vonage/vonage-mcp-server-documentation) for querying docs/code snippets; a separate community telephony MCP server (Vonage-Community/telephony-mcp-server) exposes actual voice_call/send_sms tools",
+  "composio_toolkit": "no",
+  "composio_note": "not present in Composio catalog per pre-check",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developer.vonage.com/en/getting-started/overview",
+    "https://developer.vonage.com/en/blog/introducing-the-vonage-documentation-mcp-server",
+    "https://github.com/Vonage/vonage-mcp-server-documentation"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key", "JWT"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "v2": {
+      "auth_methods": ["API key", "JWT", "Basic"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "changed_fields": ["auth_methods (added Basic Auth as the simpler alternative to JWT)"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

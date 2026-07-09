@@ -1,0 +1,55 @@
+{
+  "id": 22,
+  "name": "Twilio",
+  "category": "Communications and Messaging",
+  "one_liner": "Cloud communications platform API for SMS, voice, WhatsApp, video, and email",
+  "auth_methods": [
+    "Basic",
+    "API key"
+  ],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {
+    "type": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "notes": "REST APIs organized around resources, accessible over HTTPS or via SDKs (C#, Java, Node.js, Python, Ruby, Go, PHP); Account SID + Auth Token (or API Key/Secret) authenticate requests"
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Twilio Alpha MCP server at github.com/twilio-labs/mcp exposes 1,800+ endpoints across 30+ Twilio products; officially published by Twilio but marked Alpha/experimental, not covered by Twilio Support",
+  "composio_toolkit": "no",
+  "composio_note": "not present in Composio catalog per pre-check",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://www.twilio.com/docs/usage/api",
+    "https://www.twilio.com/docs/iam/api/authtoken",
+    "https://www.twilio.com/en-us/blog/introducing-twilio-alpha-mcp-server",
+    "https://github.com/twilio-labs/mcp"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "API key",
+        "Basic"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "v2": {
+      "auth_methods": [
+        "Basic",
+        "API key"
+      ],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "changed_fields": [
+      "self_serve_vs_gated (trial-based, not unlimited free \u2014 verified numbers/credit required to send outside sandbox)"
+    ],
+    "human_checked": true,
+    "human_verdict": "correct",
+    "human_note": "Hand-scored 2026-07-09 vs primary source: twilio.com/pricing \u2014 free trial credit, production pay-as-you-go (fetched)"
+  }
+}

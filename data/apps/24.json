@@ -1,0 +1,41 @@
+{
+  "id": 24,
+  "name": "Lark (Larksuite)",
+  "category": "Communications and Messaging",
+  "one_liner": "All-in-one collaboration suite (chat, docs, calendar) with Open Platform REST API",
+  "auth_methods": ["API key", "OAuth2", "Bearer token"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST", "SDK-only"],
+    "breadth": "broad",
+    "notes": "Server API using App ID/App Secret to obtain app_access_token, tenant_access_token, or user_access_token; free developer signup at open.larksuite.com; custom apps self-serve, store apps need app_ticket flow"
+  },
+  "existing_mcp": "official",
+  "mcp_note": "official repo larksuite/lark-openapi-mcp (\"Lark official OpenAPI MCP\") published by Larksuite's own GitHub org",
+  "composio_toolkit": "no",
+  "composio_note": "not present in Composio catalog per pre-check",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://open.larksuite.com/document/server-docs/getting-started/api-access-token/app-access-token-development-guide",
+    "https://open.larksuite.com/document/faq/authorization-credential",
+    "https://github.com/larksuite/lark-openapi-mcp"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": ["OAuth2", "API key"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "v2": {
+      "auth_methods": ["API key", "OAuth2", "Bearer token"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "changed_fields": ["auth_methods (clarified App ID/Secret + multiple token types)"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}
