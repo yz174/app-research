@@ -1,0 +1,41 @@
+{
+  "id": 2,
+  "name": "HubSpot",
+  "category": "CRM and Sales",
+  "one_liner": "Marketing/sales/service CRM platform with a broad REST API for CRM objects and content.",
+  "auth_methods": ["OAuth2", "Bearer token"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST", "Webhooks"],
+    "breadth": "broad",
+    "notes": "Date-versioned REST API at api.hubapi.com covering CRM objects, activities, marketing content. Legacy API keys were sunset in Nov 2022; private app access tokens (Bearer, built on OAuth2) are now used for single-account integrations, OAuth2 for multi-account apps. Private Apps are available on free/Starter portals with rate limits (100 req/10s, 250k/day)."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "HubSpot publishes two official MCP servers (remote MCP for CRM access, and a Developer Platform MCP) — developers.hubspot.com/ai-tools/mcp",
+  "composio_toolkit": "yes",
+  "composio_note": "slug: hubspot, https://composio.dev/toolkits/hubspot",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developers.hubspot.com/docs/api/overview",
+    "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server",
+    "https://developers.hubspot.com/ai-tools/mcp"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["OAuth2", "Bearer token"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": ["auth_methods"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

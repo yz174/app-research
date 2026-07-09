@@ -1,0 +1,41 @@
+{
+  "id": 8,
+  "name": "Close",
+  "category": "CRM and Sales",
+  "one_liner": "Sales-focused CRM (calling/email/SMS built in) with a REST API, API keys, OAuth2, and an official MCP server.",
+  "auth_methods": ["API key", "OAuth2"],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {
+    "type": ["REST", "Webhooks"],
+    "breadth": "broad",
+    "notes": "REST API covering leads, contacts, activities, custom fields, sequences, bulk actions, plus an Event Log API. API keys for scripts, OAuth2 for user-facing/listed integrations. All four paid tiers (Solo/Essentials/Growth/Scale) include API access; 14-day free trial, no credit card, no permanent free plan."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Close runs an official hosted MCP server at mcp.close.com (OAuth2 DCR, HTTP Streamable) — help.close.com/docs/mcp-server",
+  "composio_toolkit": "yes",
+  "composio_note": "slug: close, https://composio.dev/toolkits/close",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developer.close.com/",
+    "https://close.com/pricing",
+    "https://help.close.com/docs/mcp-server"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["API key", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": ["auth_methods"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

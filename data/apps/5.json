@@ -1,0 +1,40 @@
+{
+  "id": 5,
+  "name": "Twenty",
+  "category": "CRM and Sales",
+  "one_liner": "Open-source CRM (Twenty) offering REST and GraphQL APIs, webhooks, and OAuth, self-hostable for free.",
+  "auth_methods": ["API key", "OAuth2"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST", "GraphQL", "Webhooks"],
+    "breadth": "moderate",
+    "notes": "Open-source, self-hostable (Docker Compose) CRM offering REST and GraphQL APIs, webhooks, and OAuth; also offered as a managed cloud service. Being open source, credentials are effectively free/unlimited on a self-hosted instance."
+  },
+  "existing_mcp": "community",
+  "mcp_note": "No official vendor MCP yet — an open GitHub feature request exists (twentyhq/twenty#12953) — but several community servers are available (mhenry3164/twenty-crm-mcp-server, jezweb/twenty-mcp).",
+  "composio_toolkit": "no",
+  "composio_note": "Not currently a Composio toolkit.",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://docs.twenty.com/developers/introduction",
+    "https://github.com/twentyhq/twenty/issues/12953"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "v2": {
+      "auth_methods": ["API key", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-selfserve"
+    },
+    "changed_fields": ["auth_methods"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

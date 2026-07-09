@@ -1,0 +1,41 @@
+{
+  "id": 9,
+  "name": "Copper",
+  "category": "CRM and Sales",
+  "one_liner": "Google Workspace-native CRM with a token-based REST API and OAuth2, gated to higher-tier plans.",
+  "auth_methods": ["API key", "OAuth2"],
+  "self_serve_vs_gated": "paid-plan-required",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "moderate",
+    "notes": "Token-based REST API (token + user email in headers); OAuth2 Authorization Code flow preferred for partner integrations, access tokens don't expire. \"API & Embedded integration SDK\" is only included on the Professional ($59/seat/mo annual) and Business ($99/seat/mo annual) plans — not Basic. A 14-day no-credit-card trial gives temporary full-tier access, but sustained API use requires a paid Professional/Business subscription."
+  },
+  "existing_mcp": "community",
+  "mcp_note": "No official vendor MCP found; third-party/aggregator implementations exist (viaSocket, Pipedream, Apideck, MCPBundles).",
+  "composio_toolkit": "no",
+  "composio_note": "Not currently a Composio toolkit.",
+  "buildability_verdict": "buildable-with-paid",
+  "blocker": "API access restricted to Professional/Business plans ($59+/seat/month); no perpetual free tier.",
+  "evidence_urls": [
+    "https://developer.copper.com/",
+    "https://www.copper.com/pricing",
+    "https://developer.copper.com/introduction/authentication.html"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key", "OAuth2"],
+      "self_serve_vs_gated": "paid-plan-required",
+      "buildability_verdict": "buildable-with-paid"
+    },
+    "v2": {
+      "auth_methods": ["API key", "OAuth2"],
+      "self_serve_vs_gated": "paid-plan-required",
+      "buildability_verdict": "buildable-with-paid"
+    },
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

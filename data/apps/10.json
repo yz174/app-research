@@ -1,0 +1,53 @@
+{
+  "id": 10,
+  "name": "DealCloud",
+  "category": "CRM and Sales",
+  "one_liner": "Intapp DealCloud is an enterprise M&A/dealmaking CRM with a REST API gated to existing customer admins.",
+  "auth_methods": [
+    "OAuth2",
+    "API key"
+  ],
+  "self_serve_vs_gated": "partnership-or-contact-sales",
+  "api_surface": {
+    "type": [
+      "REST",
+      "Webhooks"
+    ],
+    "breadth": "moderate",
+    "notes": "REST API (api.docs.dealcloud.com) covering schema management, data/row/file operations, user management, and \"publications\" for real-time events. Auth via Client ID/Secret + Authorization Token (OAuth2-style). Credentials are issued only to existing DealCloud customers by a system admin (Platform Manager role) \u2014 there is no public self-serve signup; the product (now under Intapp) is sold via demo request / contact sales."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Vendor-announced MCP server \u2014 'client preview starting July 2026' per api.docs.dealcloud.com. Pre-GA; no public endpoint to curl yet. Confidence medium.",
+  "composio_toolkit": "no",
+  "composio_note": "Not currently a Composio toolkit.",
+  "buildability_verdict": "needs-outreach",
+  "blocker": "API credentials require an existing DealCloud/Intapp customer account with admin (Platform Manager) role; no public self-serve trial or signup \u2014 product is sold via contact sales/demo.",
+  "evidence_urls": [
+    "https://api.docs.dealcloud.com/",
+    "https://www.dealcloud.com/pricing/"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "partnership-or-contact-sales",
+      "buildability_verdict": "needs-outreach"
+    },
+    "v2": {
+      "auth_methods": [
+        "OAuth2",
+        "API key"
+      ],
+      "self_serve_vs_gated": "partnership-or-contact-sales",
+      "buildability_verdict": "needs-outreach"
+    },
+    "changed_fields": [
+      "auth_methods"
+    ],
+    "human_checked": true,
+    "human_verdict": "correct",
+    "human_note": "Hand-scored 2026-07-09 vs primary source: Intapp/DealCloud sold via sales; admin-provisioned creds"
+  }
+}

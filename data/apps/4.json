@@ -1,0 +1,41 @@
+{
+  "id": 4,
+  "name": "Attio",
+  "category": "CRM and Sales",
+  "one_liner": "Modern, flexible CRM with a REST API, webhooks, and a hosted MCP server for AI agents.",
+  "auth_methods": ["API key", "OAuth2"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST", "Webhooks"],
+    "breadth": "broad",
+    "notes": "REST API to read/write workspace objects/records plus realtime webhooks. API keys available on all plans including the Free tier (up to 3 seats, admin generates the key); OAuth2 used for the hosted MCP server and third-party apps."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Attio publishes a hosted MCP server (docs.attio.com/mcp/overview) with OAuth-based one-click setup; multiple community servers (e.g. kesslerio/attio-mcp-server) also exist.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug: attio, https://composio.dev/toolkits/attio",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://docs.attio.com/",
+    "https://docs.attio.com/mcp/overview",
+    "https://attio.com/help/apps/other-apps/generating-an-api-key"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["API key", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": ["auth_methods"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

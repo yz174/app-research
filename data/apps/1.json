@@ -1,0 +1,54 @@
+{
+  "id": 1,
+  "name": "Salesforce",
+  "category": "CRM and Sales",
+  "one_liner": "Enterprise CRM platform with REST, SOAP, GraphQL and Bulk APIs for sales/service data.",
+  "auth_methods": [
+    "OAuth2"
+  ],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": [
+      "REST",
+      "SOAP",
+      "GraphQL",
+      "Webhooks"
+    ],
+    "breadth": "broad",
+    "notes": "REST, SOAP, GraphQL, Bulk 2.0, and Streaming APIs; connected apps use OAuth2 (Client Credentials flow now recommended over deprecated username-password flow)."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Salesforce Hosted MCP Servers (GA as of 2026 for Enterprise Edition+ orgs) plus salesforcecli/mcp for DX tooling; see developer.salesforce.com/blogs/2025/06/introducing-mcp-support-across-salesforce",
+  "composio_toolkit": "yes",
+  "composio_note": "slug: salesforce, https://composio.dev/toolkits/salesforce",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developer.salesforce.com/docs/apis",
+    "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/quickstart_oauth.htm",
+    "https://developer.salesforce.com/blogs/2025/06/introducing-mcp-support-across-salesforce"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [
+      "self_serve_vs_gated"
+    ],
+    "human_checked": true,
+    "human_verdict": "correct",
+    "human_note": "Hand-scored 2026-07-09 vs primary source: developer.salesforce.com/free-trials \u2014 Dev Edition free, no time limit (fetched)"
+  }
+}

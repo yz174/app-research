@@ -1,0 +1,41 @@
+{
+  "id": 7,
+  "name": "Zoho CRM",
+  "category": "CRM and Sales",
+  "one_liner": "Zoho's CRM suite with a broad REST API (Core/Bulk/Composite/Query) and OAuth2 self-clients.",
+  "auth_methods": ["OAuth2"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST", "Webhooks"],
+    "breadth": "broad",
+    "notes": "V8 REST API spans Metadata, Core (CRUD), Composite (batch), Bulk, Notification, and Query (SQL-like) APIs. Auth via OAuth2, including a \"Self Client\" flow (Authorization Code or Client Credentials) for server-to-server use. Free edition (up to 3 users) includes API access at 5,000 calls/day."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Zoho publishes official MCP servers for CRM (four pre-built servers by function) — zoho.com/crm/developer/docs/mcp/overview.html and zoho.com/mcp/",
+  "composio_toolkit": "yes",
+  "composio_note": "slug: zoho, https://composio.dev/toolkits/zoho",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://www.zoho.com/crm/developer/docs/api/v8/",
+    "https://www.zoho.com/crm/zohocrm-pricing.html",
+    "https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["OAuth2"],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

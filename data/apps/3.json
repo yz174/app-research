@@ -1,0 +1,41 @@
+{
+  "id": 3,
+  "name": "Pipedrive",
+  "category": "CRM and Sales",
+  "one_liner": "Sales pipeline CRM with a RESTful API and native MCP server for deals, contacts, and activities.",
+  "auth_methods": ["API key", "OAuth2"],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {
+    "type": ["REST", "Webhooks"],
+    "breadth": "broad",
+    "notes": "RESTful JSON API with CORS support, OpenAPI 3 spec, official Node.js/PHP client libraries. API token available on every plan; daily token budget scales with plan/seats. No perpetual free plan — trial only."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Pipedrive launched a native MCP server in 2026 (support.pipedrive.com/en/article/mcp); several community servers also exist on GitHub.",
+  "composio_toolkit": "yes",
+  "composio_note": "slug: pipedrive, https://composio.dev/toolkits/pipedrive",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developers.pipedrive.com/docs/api/v1",
+    "https://support.pipedrive.com/en/article/mcp",
+    "https://www.pipedrive.com/en/newsroom/pipedrive-launches-native-mcp-server-bringing-crm-workflows-directly-into-ai-assistants"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": ["API key", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": ["API key", "OAuth2"],
+      "self_serve_vs_gated": "self-serve-trial",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}
