@@ -1,0 +1,702 @@
+{
+  "1": {
+    "name": "Salesforce",
+    "category": "CRM and Sales",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "2": {
+    "name": "HubSpot",
+    "category": "CRM and Sales",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "3": {
+    "name": "Pipedrive",
+    "category": "CRM and Sales",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "4": {
+    "name": "Attio",
+    "category": "CRM and Sales",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "5": {
+    "name": "Twenty",
+    "category": "CRM and Sales",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "6": {
+    "name": "Podio",
+    "category": "CRM and Sales",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "7": {
+    "name": "Zoho CRM",
+    "category": "CRM and Sales",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "8": {
+    "name": "Close",
+    "category": "CRM and Sales",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "9": {
+    "name": "Copper",
+    "category": "CRM and Sales",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "10": {
+    "name": "DealCloud",
+    "category": "CRM and Sales",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "11": {
+    "name": "Zendesk",
+    "category": "Support and Helpdesk",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "12": {
+    "name": "Intercom",
+    "category": "Support and Helpdesk",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "13": {
+    "name": "Freshdesk",
+    "category": "Support and Helpdesk",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "14": {
+    "name": "Front",
+    "category": "Support and Helpdesk",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "15": {
+    "name": "Pylon",
+    "category": "Support and Helpdesk",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "16": {
+    "name": "LiveAgent",
+    "category": "Support and Helpdesk",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "17": {
+    "name": "Plain",
+    "category": "Support and Helpdesk",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "18": {
+    "name": "Help Scout",
+    "category": "Support and Helpdesk",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "19": {
+    "name": "Gorgias",
+    "category": "Support and Helpdesk",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "20": {
+    "name": "Gladly",
+    "category": "Support and Helpdesk",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "21": {
+    "name": "Slack",
+    "category": "Communications and Messaging",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "22": {
+    "name": "Twilio",
+    "category": "Communications and Messaging",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "23": {
+    "name": "Zoho Cliq",
+    "category": "Communications and Messaging",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "24": {
+    "name": "Lark (Larksuite)",
+    "category": "Communications and Messaging",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "25": {
+    "name": "Pumble",
+    "category": "Communications and Messaging",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "26": {
+    "name": "Discord",
+    "category": "Communications and Messaging",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "27": {
+    "name": "Telegram",
+    "category": "Communications and Messaging",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "28": {
+    "name": "WhatsApp Business",
+    "category": "Communications and Messaging",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "29": {
+    "name": "Aircall",
+    "category": "Communications and Messaging",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "30": {
+    "name": "Vonage",
+    "category": "Communications and Messaging",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "31": {
+    "name": "Google Ads",
+    "category": "Marketing, Ads, Email and Social",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "32": {
+    "name": "Meta Ads",
+    "category": "Marketing, Ads, Email and Social",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "33": {
+    "name": "LinkedIn Ads",
+    "category": "Marketing, Ads, Email and Social",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "34": {
+    "name": "GoHighLevel",
+    "category": "Marketing, Ads, Email and Social",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "35": {
+    "name": "Mailchimp",
+    "category": "Marketing, Ads, Email and Social",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "36": {
+    "name": "Klaviyo",
+    "category": "Marketing, Ads, Email and Social",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "37": {
+    "name": "systeme.io",
+    "category": "Marketing, Ads, Email and Social",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "38": {
+    "name": "Pinterest",
+    "category": "Marketing, Ads, Email and Social",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "39": {
+    "name": "Threads (Meta)",
+    "category": "Marketing, Ads, Email and Social",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "40": {
+    "name": "SendGrid",
+    "category": "Marketing, Ads, Email and Social",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "41": {
+    "name": "Shopify",
+    "category": "Ecommerce",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "42": {
+    "name": "WooCommerce",
+    "category": "Ecommerce",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "43": {
+    "name": "BigCommerce",
+    "category": "Ecommerce",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "44": {
+    "name": "Salesforce Commerce Cloud",
+    "category": "Ecommerce",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "45": {
+    "name": "Magento (Adobe Commerce)",
+    "category": "Ecommerce",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "46": {
+    "name": "Squarespace",
+    "category": "Ecommerce",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "47": {
+    "name": "Ecwid",
+    "category": "Ecommerce",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "48": {
+    "name": "Gumroad",
+    "category": "Ecommerce",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "49": {
+    "name": "Amazon Selling Partner",
+    "category": "Ecommerce",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "50": {
+    "name": "fanbasis",
+    "category": "Ecommerce",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "51": {
+    "name": "DataForSEO",
+    "category": "Data, SEO and Scraping",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "52": {
+    "name": "SE Ranking",
+    "category": "Data, SEO and Scraping",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "53": {
+    "name": "Ahrefs",
+    "category": "Data, SEO and Scraping",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "54": {
+    "name": "MrScraper",
+    "category": "Data, SEO and Scraping",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "55": {
+    "name": "Apify",
+    "category": "Data, SEO and Scraping",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "56": {
+    "name": "Firecrawl",
+    "category": "Data, SEO and Scraping",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "57": {
+    "name": "Bright Data",
+    "category": "Data, SEO and Scraping",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "58": {
+    "name": "Sherlock",
+    "category": "Data, SEO and Scraping",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "59": {
+    "name": "Waterfall.io",
+    "category": "Data, SEO and Scraping",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "60": {
+    "name": "Clay",
+    "category": "Data, SEO and Scraping",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "61": {
+    "name": "GitHub",
+    "category": "Developer, Infra and Data Platforms",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "62": {
+    "name": "Vercel",
+    "category": "Developer, Infra and Data Platforms",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "63": {
+    "name": "Netlify",
+    "category": "Developer, Infra and Data Platforms",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "64": {
+    "name": "Cloudflare",
+    "category": "Developer, Infra and Data Platforms",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "65": {
+    "name": "Supabase",
+    "category": "Developer, Infra and Data Platforms",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "66": {
+    "name": "Neo4j",
+    "category": "Developer, Infra and Data Platforms",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "67": {
+    "name": "Snowflake",
+    "category": "Developer, Infra and Data Platforms",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "68": {
+    "name": "MongoDB Atlas",
+    "category": "Developer, Infra and Data Platforms",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "69": {
+    "name": "Datadog",
+    "category": "Developer, Infra and Data Platforms",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "70": {
+    "name": "Sentry",
+    "category": "Developer, Infra and Data Platforms",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "71": {
+    "name": "Notion",
+    "category": "Productivity and Project Management",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "72": {
+    "name": "Airtable",
+    "category": "Productivity and Project Management",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "73": {
+    "name": "Linear",
+    "category": "Productivity and Project Management",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "74": {
+    "name": "Jira",
+    "category": "Productivity and Project Management",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "75": {
+    "name": "Asana",
+    "category": "Productivity and Project Management",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "76": {
+    "name": "Monday.com",
+    "category": "Productivity and Project Management",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "77": {
+    "name": "ClickUp",
+    "category": "Productivity and Project Management",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "78": {
+    "name": "Coda",
+    "category": "Productivity and Project Management",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "79": {
+    "name": "Smartsheet",
+    "category": "Productivity and Project Management",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "80": {
+    "name": "Harvest",
+    "category": "Productivity and Project Management",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "81": {
+    "name": "Stripe",
+    "category": "Finance and Fintech",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "82": {
+    "name": "Plaid",
+    "category": "Finance and Fintech",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "83": {
+    "name": "Binance",
+    "category": "Finance and Fintech",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "84": {
+    "name": "Paygent Connect",
+    "category": "Finance and Fintech",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "85": {
+    "name": "iPayX",
+    "category": "Finance and Fintech",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "86": {
+    "name": "QuickBooks",
+    "category": "Finance and Fintech",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "87": {
+    "name": "Xero",
+    "category": "Finance and Fintech",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "88": {
+    "name": "Brex",
+    "category": "Finance and Fintech",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "89": {
+    "name": "Ramp",
+    "category": "Finance and Fintech",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "90": {
+    "name": "PitchBook",
+    "category": "Finance and Fintech",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "91": {
+    "name": "NotebookLM",
+    "category": "AI, Research and Media-native",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "92": {
+    "name": "Otter AI",
+    "category": "AI, Research and Media-native",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "93": {
+    "name": "Fathom",
+    "category": "AI, Research and Media-native",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "94": {
+    "name": "Consensus",
+    "category": "AI, Research and Media-native",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "95": {
+    "name": "Reducto",
+    "category": "AI, Research and Media-native",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  },
+  "96": {
+    "name": "Devin",
+    "category": "AI, Research and Media-native",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "97": {
+    "name": "Higgsfield",
+    "category": "AI, Research and Media-native",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "98": {
+    "name": "Mermaid CLI",
+    "category": "AI, Research and Media-native",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "99": {
+    "name": "YouTube Transcript",
+    "category": "AI, Research and Media-native",
+    "researched": true,
+    "verified": true,
+    "human_checked": false
+  },
+  "100": {
+    "name": "Grain",
+    "category": "AI, Research and Media-native",
+    "researched": true,
+    "verified": true,
+    "human_checked": true
+  }
+}
