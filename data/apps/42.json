@@ -1,0 +1,33 @@
+{
+  "id": 42,
+  "name": "WooCommerce",
+  "category": "Ecommerce",
+  "one_liner": "Free open-source WordPress ecommerce plugin with a self-hosted REST API for store data.",
+  "auth_methods": ["API key", "Basic", "HMAC-signed"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "broad",
+    "notes": "WP REST API v3. Consumer key/secret generated in WP admin (WooCommerce > Settings > Advanced > REST API); HTTP Basic Auth over HTTPS or OAuth 1.0a one-legged for HTTP."
+  },
+  "existing_mcp": "community",
+  "mcp_note": "Many third-party servers (techspawn/woocommerce-mcp-server, juanlurg/woocommerce-mcp, iOSDevSK/mcp-for-woocommerce built on Automattic's WordPress MCP, primrose-mcp). WooCommerce also documents MCP integration at developer.woocommerce.com/docs/features/mcp/ but no single first-party WooCommerce-branded MCP server confirmed.",
+  "composio_toolkit": "no",
+  "composio_note": "Pre-checked as not in Composio catalog.",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://developer.woocommerce.com/docs/apis/rest-api/authentication/",
+    "https://woocommerce.github.io/woocommerce-rest-api-docs/",
+    "https://developer.woocommerce.com/docs/features/mcp/"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {"auth_methods": ["API key", "Basic"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-selfserve"},
+    "v2": {"auth_methods": ["API key", "Basic", "HMAC-signed"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-selfserve"},
+    "changed_fields": ["auth_methods"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

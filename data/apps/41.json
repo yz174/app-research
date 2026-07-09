@@ -1,0 +1,56 @@
+{
+  "id": 41,
+  "name": "Shopify",
+  "category": "Ecommerce",
+  "one_liner": "Hosted ecommerce platform with a broad Admin/GraphQL API for products, orders, customers, and storefronts.",
+  "auth_methods": [
+    "OAuth2",
+    "Bearer token"
+  ],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": [
+      "REST",
+      "GraphQL",
+      "Webhooks"
+    ],
+    "breadth": "broad",
+    "notes": "Admin API (GraphQL primary, REST being deprecated), Storefront GraphQL API, extensive webhooks. Free Partner account + unlimited free development stores for building/testing."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Shopify publishes official Storefront MCP, Customer Accounts MCP, and a local Dev MCP server (shopify.dev/docs/apps/build/storefront-mcp, devmcp).",
+  "composio_toolkit": "yes",
+  "composio_note": "Confirmed catalog slug 'shopify' at composio.dev/toolkits/shopify.",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://shopify.dev/docs/api/usage/authentication",
+    "https://shopify.dev/docs/apps/build/authentication-authorization",
+    "https://shopify.dev/docs/api/development-stores",
+    "https://shopify.dev/docs/apps/build/storefront-mcp"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "v2": {
+      "auth_methods": [
+        "OAuth2",
+        "Bearer token"
+      ],
+      "self_serve_vs_gated": "self-serve-free",
+      "buildability_verdict": "build-now-catalog"
+    },
+    "changed_fields": [
+      "auth_methods"
+    ],
+    "human_checked": true,
+    "human_verdict": "correct",
+    "human_note": "Hand-scored 2026-07-09 vs primary source: Shopify free dev/partner store; in Composio catalog"
+  }
+}

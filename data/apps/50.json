@@ -1,0 +1,31 @@
+{
+  "id": 50,
+  "name": "fanbasis",
+  "category": "Ecommerce",
+  "one_liner": "Payments/subscriptions infrastructure for creators with a self-serve REST API and webhooks.",
+  "auth_methods": ["API key"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST", "Webhooks"],
+    "breadth": "narrow",
+    "notes": "REST API authenticated via x-api-key header, generated from the FanBasis dashboard after account creation. Separate sandbox (qa.dev-fan-basis.com) and production (fanbasis.com) environments. SDKs listed for Node, Python, PHP, Ruby. No formal sales-approval gate observed for standard API access, though a creator account is required."
+  },
+  "existing_mcp": "none",
+  "mcp_note": "No MCP server found for fanbasis in search.",
+  "composio_toolkit": "no",
+  "composio_note": "Pre-checked as not in Composio catalog.",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://apidocs.fan/"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {"auth_methods": ["unknown"], "self_serve_vs_gated": "closed-no-public-api", "buildability_verdict": "blocked-no-api"},
+    "v2": {"auth_methods": ["API key"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-selfserve"},
+    "changed_fields": ["auth_methods", "self_serve_vs_gated", "buildability_verdict"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

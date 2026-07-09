@@ -1,0 +1,33 @@
+{
+  "id": 46,
+  "name": "Squarespace",
+  "category": "Ecommerce",
+  "one_liner": "Website builder with Commerce APIs (orders, inventory, products) gated to paid Commerce/Advanced plans.",
+  "auth_methods": ["OAuth2", "API key"],
+  "self_serve_vs_gated": "paid-plan-required",
+  "api_surface": {
+    "type": ["REST", "Webhooks"],
+    "breadth": "moderate",
+    "notes": "Commerce APIs (Orders, Inventory, Products, Transactions, Analytics, Contacts, Webhook Subscriptions). API keys generated in site Settings > Advanced > Developer API Keys, or OAuth for registered Squarespace Extensions. Orders/Inventory/Transactions require Core, Plus, Advanced, or Commerce Advanced plans -- not available on trial or lower tiers per Squarespace support docs."
+  },
+  "existing_mcp": "community",
+  "mcp_note": "Community servers exist (BusyBee3333/squarespace-mcp-2026-complete with 100+ tools) plus hosted integrations via Pipedream and viaSocket. No official Squarespace-published MCP found.",
+  "composio_toolkit": "no",
+  "composio_note": "Pre-checked as not in Composio catalog.",
+  "buildability_verdict": "buildable-with-paid",
+  "blocker": "Commerce API access requires a paid Core/Plus/Advanced/Commerce Advanced Squarespace plan; not available on free trial.",
+  "evidence_urls": [
+    "https://developers.squarespace.com/commerce-apis/overview",
+    "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+    "https://support.squarespace.com/hc/en-us/articles/236297987-Squarespace-API-keys"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {"auth_methods": ["OAuth2", "API key"], "self_serve_vs_gated": "paid-plan-required", "buildability_verdict": "buildable-with-paid"},
+    "v2": {"auth_methods": ["OAuth2", "API key"], "self_serve_vs_gated": "paid-plan-required", "buildability_verdict": "buildable-with-paid"},
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

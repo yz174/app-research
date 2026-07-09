@@ -1,0 +1,33 @@
+{
+  "id": 47,
+  "name": "Ecwid",
+  "category": "Ecommerce",
+  "one_liner": "Embeddable ecommerce widget/storefront platform with a REST API for products, orders, and storefronts.",
+  "auth_methods": ["OAuth2", "Bearer token"],
+  "self_serve_vs_gated": "paid-plan-required",
+  "api_surface": {
+    "type": ["REST", "Webhooks"],
+    "breadth": "moderate",
+    "notes": "Private/public access tokens obtained via Ecwid's OAuth app-install flow (Authorization: Bearer). Secondary sources indicate REST API access is gated to the higher-tier 'Unlimited' plan ($99/mo) since Ecwid replaced its free plan with a paid 'Starter' tier in 2025; could not fully confirm on official docs (api-docs.ecwid.com pages redirected/404'd during research)."
+  },
+  "existing_mcp": "none",
+  "mcp_note": "No dedicated Ecwid MCP server found in search.",
+  "composio_toolkit": "no",
+  "composio_note": "Pre-checked as not in Composio catalog.",
+  "buildability_verdict": "buildable-with-paid",
+  "blocker": "REST API access appears limited to paid plans (reportedly Unlimited tier); could not verify directly on api-docs.ecwid.com due to broken/redirecting doc links during research.",
+  "evidence_urls": [
+    "https://github.com/Ecwid/ecwid-api-docs/blob/master/includes/_authentication.md",
+    "https://www.temperstack.com/plans/ecwid/",
+    "https://support.ecwid.com/hc/en-us/articles/207100729-Ecwid-plans-and-features"
+  ],
+  "confidence": "low",
+  "verification": {
+    "v1": {"auth_methods": ["OAuth2"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-selfserve"},
+    "v2": {"auth_methods": ["OAuth2", "Bearer token"], "self_serve_vs_gated": "paid-plan-required", "buildability_verdict": "buildable-with-paid"},
+    "changed_fields": ["self_serve_vs_gated", "buildability_verdict"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

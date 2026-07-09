@@ -1,0 +1,33 @@
+{
+  "id": 49,
+  "name": "Amazon Selling Partner API",
+  "category": "Ecommerce",
+  "one_liner": "Amazon's REST API for sellers/vendors to manage orders, inventory, catalog, and reports programmatically.",
+  "auth_methods": ["OAuth2", "AWS SigV4"],
+  "self_serve_vs_gated": "admin-approval",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "broad",
+    "notes": "OAuth2 via Login with Amazon (LWA); historically also required AWS SigV4-signed requests (largely phased out for most endpoints but still referenced in docs/tooling). Private seller/vendor apps are self-authorized but require a professional selling account OR Solution Provider Portal registration; public apps require Amazon's review/approval ('Amazon will evaluate your information and create a case') before granting SP-API access."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Amazon's own amzn org publishes dev tooling (selling-partner-api-samples repo includes an sp-api-dev-mcp local MCP package and a Data Kiosk MCP sample). Multiple community servers also exist (mattcoatsworth/AmazonSeller-mcp-server, jay-trivedi/amazon_sp_mcp, enginterzi/amazon-seller-mcp).",
+  "composio_toolkit": "no",
+  "composio_note": "Verified SUSPECT match: composio.dev/toolkits/amazon does not list a dedicated Amazon Selling Partner API toolkit among its ~35 ecommerce toolkits (only an unrelated 'Asin data api' product research tool appears); composio.dev/tools/amazon_seller_central/all returned HTTP 404. Catalog's 'amazon' slug entry could not be confirmed as SP-API.",
+  "buildability_verdict": "needs-outreach",
+  "blocker": "Amazon requires developer registration with manual review/approval (case-by-case) plus a professional seller account or Solution Provider Portal enrollment before issuing SP-API credentials.",
+  "evidence_urls": [
+    "https://developer-docs.amazon.com/sp-api/docs/authorizing-selling-partner-api-applications",
+    "https://developer-docs.amazon.com/sp-api/docs/sp-api-registration-overview",
+    "https://composio.dev/toolkits/amazon"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {"auth_methods": ["OAuth2", "AWS SigV4"], "self_serve_vs_gated": "admin-approval", "buildability_verdict": "needs-outreach"},
+    "v2": {"auth_methods": ["OAuth2", "AWS SigV4"], "self_serve_vs_gated": "admin-approval", "buildability_verdict": "needs-outreach"},
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

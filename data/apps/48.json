@@ -1,0 +1,32 @@
+{
+  "id": 48,
+  "name": "Gumroad",
+  "category": "Ecommerce",
+  "one_liner": "Creator commerce platform (digital products/subscriptions) with a free OAuth2 REST API.",
+  "auth_methods": ["OAuth2", "Bearer token"],
+  "self_serve_vs_gated": "self-serve-free",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "moderate",
+    "notes": "REST API at api.gumroad.com/v2. Register an application in Advanced Settings to get client_id/secret, then standard OAuth2 authorization-code flow at gumroad.com/oauth/authorize and /oauth/token. Access tokens don't expire unless revoked. Free to register."
+  },
+  "existing_mcp": "community",
+  "mcp_note": "Community servers: rmarescu/gumroad-mcp, keithah/gumroad-mcp.",
+  "composio_toolkit": "yes",
+  "composio_note": "Confirmed catalog slug 'gumroad' at composio.dev/toolkits/gumroad.",
+  "buildability_verdict": "build-now-catalog",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://gumroad.com/help/article/280-create-application-api",
+    "https://gumroad.com/api"
+  ],
+  "confidence": "high",
+  "verification": {
+    "v1": {"auth_methods": ["OAuth2", "API key"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-catalog"},
+    "v2": {"auth_methods": ["OAuth2", "Bearer token"], "self_serve_vs_gated": "self-serve-free", "buildability_verdict": "build-now-catalog"},
+    "changed_fields": ["auth_methods"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

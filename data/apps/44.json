@@ -1,0 +1,33 @@
+{
+  "id": 44,
+  "name": "Salesforce Commerce Cloud",
+  "category": "Ecommerce",
+  "one_liner": "Enterprise B2C/B2B commerce platform (SCAPI/OCAPI) for existing Commerce Cloud customer instances.",
+  "auth_methods": ["OAuth2"],
+  "self_serve_vs_gated": "partnership-or-contact-sales",
+  "api_surface": {
+    "type": ["REST"],
+    "breadth": "broad",
+    "notes": "SCAPI (Shopper APIs via SLAS OAuth2.1, Admin APIs via Account Manager OAuth2 client_credentials) is the current API; OCAPI is deprecated. Docs state 'For B2C Commerce customers, the API is available at no extra cost' -- i.e. requires an existing paid Commerce Cloud org, not a standalone free-signup product. A limited demo sandbox exists for exploration only."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "Salesforce publishes an official B2C DX MCP Server (SalesforceCommerceCloud/b2c-developer-tooling) plus MCP Shopper tools (pilot) and PWA Kit MCP; community server taurgis/sfcc-dev-mcp also exists.",
+  "composio_toolkit": "no",
+  "composio_note": "Verified: Composio's 'salesforce' catalog toolkit (composio.dev/toolkits/salesforce) is Salesforce CRM/Sales Cloud (179 tools: contacts, leads, opportunities, SOQL) -- confirmed SUSPECT parent-brand match, not Commerce Cloud. Composio has no dedicated Commerce Cloud toolkit found.",
+  "buildability_verdict": "needs-outreach",
+  "blocker": "Requires an existing paid B2C Commerce Cloud customer org/contract to obtain real API credentials; no standalone self-serve signup for the commerce API itself.",
+  "evidence_urls": [
+    "https://developer.salesforce.com/docs/commerce/commerce-api/guide/scapi-get-started.html",
+    "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+    "https://composio.dev/toolkits/salesforce"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {"auth_methods": ["OAuth2"], "self_serve_vs_gated": "partnership-or-contact-sales", "buildability_verdict": "needs-outreach"},
+    "v2": {"auth_methods": ["OAuth2"], "self_serve_vs_gated": "partnership-or-contact-sales", "buildability_verdict": "needs-outreach"},
+    "changed_fields": [],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}

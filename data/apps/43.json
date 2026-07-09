@@ -1,0 +1,33 @@
+{
+  "id": 43,
+  "name": "BigCommerce",
+  "category": "Ecommerce",
+  "one_liner": "Hosted ecommerce SaaS platform with REST/GraphQL Admin and Storefront APIs.",
+  "auth_methods": ["OAuth2", "Bearer token"],
+  "self_serve_vs_gated": "self-serve-trial",
+  "api_surface": {
+    "type": ["REST", "GraphQL", "Webhooks"],
+    "breadth": "broad",
+    "notes": "OAuth-based API accounts (store/app/account-level); most REST + GraphQL Admin endpoints use X-Auth-Token access tokens. 15-day free trial store (no credit card) is a full working store usable for API credentials/testing; live orders require upgrading to a paid plan."
+  },
+  "existing_mcp": "official",
+  "mcp_note": "BigCommerce runs an official Storefront MCP Early Access / AI Labs Developer Beta (bigcommerce.com/blog/storefront-mcp/); also several community servers (isaacgounton/bigcommerce-api-mcp, StackOne, CData connectors).",
+  "composio_toolkit": "no",
+  "composio_note": "Pre-checked as not in Composio catalog.",
+  "buildability_verdict": "build-now-selfserve",
+  "blocker": "none",
+  "evidence_urls": [
+    "https://docs.bigcommerce.com/docs/start/authentication",
+    "https://www.bigcommerce.com/free-trial/",
+    "https://www.bigcommerce.com/blog/storefront-mcp/"
+  ],
+  "confidence": "medium",
+  "verification": {
+    "v1": {"auth_methods": ["OAuth2", "API key"], "self_serve_vs_gated": "self-serve-trial", "buildability_verdict": "build-now-selfserve"},
+    "v2": {"auth_methods": ["OAuth2", "Bearer token"], "self_serve_vs_gated": "self-serve-trial", "buildability_verdict": "build-now-selfserve"},
+    "changed_fields": ["auth_methods"],
+    "human_checked": false,
+    "human_verdict": "unset",
+    "human_note": ""
+  }
+}
